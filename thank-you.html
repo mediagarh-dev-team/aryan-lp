@@ -1,0 +1,428 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="./images/Logo.webp" />
+    <title>Thank You | The Aryan School</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Manrope:wght@200..800&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap 5 + Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+    <!-- Custom -->
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/responsive.css" rel="stylesheet" />
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NT54ZH5J"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+    </script>
+    <style>
+        :root {
+            --font-heading: "Manrope", sans-serif;
+            --font-body: "DM Sans", sans-serif;
+            --container-width: 1320px;
+            --color-yellow: #FFD11A;
+            --color-red: #D9363E;
+            --color-blue: #2166C1;
+            --color-dark: #252C36;
+            --color-dark2: #1A1A1A;
+            --color-light-blue: #2986FD;
+            --color-ice: #EAF2FC;
+            --color-cream: #F5F3ED;
+            --color-white: #FFFFFF;
+            --color-whatsapp: #25D366;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background-color: var(--color-cream);
+            color: var(--color-dark);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            margin: 0;
+        }
+
+        /* Header */
+        .ty-header {
+            background-color: var(--color-white);
+            padding: 16px 0;
+            border-bottom: 1px solid rgba(37, 44, 54, 0.08);
+        }
+
+        .ty-logo {
+            max-height: 60px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        /* Main Section */
+        .ty-main {
+            padding: 60px 15px;
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .ty-card {
+            background: var(--color-white);
+            border-radius: 20px;
+            max-width: 650px;
+            width: 100%;
+            padding: 45px 40px;
+            box-shadow: 0 20px 50px rgba(37, 44, 54, 0.08);
+            border-top: 6px solid var(--color-blue);
+            position: relative;
+            overflow: hidden;
+        }
+
+
+        .ty-icon-wrap {
+            width: 80px;
+            height: 80px;
+            background-color: var(--color-ice);
+            color: var(--color-blue);
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2.5rem;
+            margin-bottom: 24px;
+            border: 2px solid rgba(33, 102, 193, 0.15);
+        }
+
+        .ty-badge {
+            display: inline-block;
+            background-color: var(--color-yellow);
+            color: var(--color-dark2);
+            font-family: var(--font-heading);
+            font-weight: 700;
+            font-size: 0.78rem;
+            text-transform: uppercase;
+            letter-spacing: 0.8px;
+            padding: 5px 14px;
+            border-radius: 50px;
+            margin-bottom: 14px;
+        }
+
+        .ty-title {
+            font-family: var(--font-heading);
+            font-weight: 800;
+            font-size: 2.1rem;
+            color: var(--color-dark2);
+            margin-bottom: 12px;
+            line-height: 1.25;
+        }
+
+        .ty-subtitle {
+            font-size: 1.05rem;
+            color: #555E6B;
+            line-height: 1.6;
+            margin-bottom: 28px;
+        }
+
+        /* Submitted Details Box */
+        .ty-details-box {
+            background-color: var(--color-ice);
+            border: 1px solid rgba(33, 102, 193, 0.15);
+            border-radius: 14px;
+            padding: 22px 24px;
+            text-align: left;
+            margin-bottom: 30px;
+        }
+
+        .ty-details-title {
+            font-family: var(--font-heading);
+            font-size: 0.85rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.6px;
+            color: var(--color-blue);
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .ty-detail-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 9px 0;
+            border-bottom: 1px dashed rgba(37, 44, 54, 0.12);
+            font-size: 0.95rem;
+        }
+
+        .ty-detail-row:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+
+        .ty-detail-label {
+            color: #555E6B;
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .ty-detail-label i {
+            color: var(--color-blue);
+        }
+
+        .ty-detail-value {
+            font-weight: 700;
+            color: var(--color-dark2);
+            word-break: break-word;
+            text-align: right;
+        }
+
+        /* Buttons */
+        .ty-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            justify-content: center;
+        }
+
+        .btn-ty-primary {
+            background-color: var(--color-blue);
+            color: var(--color-white);
+            font-family: var(--font-heading);
+            font-weight: 700;
+            padding: 13px 28px;
+            border-radius: 10px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.25s ease;
+            border: none;
+        }
+
+        .btn-ty-primary:hover {
+            background-color: var(--color-dark);
+            color: var(--color-white);
+            transform: translateY(-2px);
+        }
+
+        .btn-ty-whatsapp {
+            background-color: var(--color-whatsapp);
+            color: var(--color-white);
+            font-family: var(--font-heading);
+            font-weight: 700;
+            padding: 13px 26px;
+            border-radius: 10px;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: all 0.25s ease;
+        }
+
+        .btn-ty-whatsapp:hover {
+            background-color: #1ebe5d;
+            color: var(--color-white);
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+        .ty-footer {
+            background-color: var(--color-dark2);
+            color: rgba(255, 255, 255, 0.75);
+            padding: 18px 0;
+            font-size: 0.88rem;
+            text-align: center;
+        }
+
+        @media (max-width: 576px) {
+            .ty-card {
+                padding: 32px 22px;
+            }
+
+            .ty-title {
+                font-size: 1.65rem;
+            }
+
+            .ty-detail-row {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 3px;
+            }
+
+            .ty-detail-value {
+                text-align: left;
+            }
+
+            .ty-actions a {
+                width: 100%;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header with Logo -->
+    <header class="ty-header">
+        <div class="container text-center">
+            <a href="index.html">
+                <img src="./images/Logo.webp" alt="The Aryan School Logo" class="ty-logo" />
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Thank You Content -->
+    <main class="ty-main">
+        <div class="ty-card text-center" data-aos="fade-up" data-aos-duration="700">
+
+            <div class="ty-icon-wrap">
+                <i class="bi bi-check-circle-fill"></i>
+            </div>
+
+            <div>
+                <span class="ty-badge">Enquiry Submitted</span>
+            </div>
+
+            <h1 class="ty-title">Thank You<span id="userGreetingName"></span>!</h1>
+
+            <p class="ty-subtitle">
+                We have received your admission enquiry for <strong>The Aryan School</strong>. Our admissions counsellor
+                will review your details and connect with you shortly.
+            </p>
+
+            <!-- Dynamic Form Details Section (Auto-hides if no data is found) -->
+            <div id="submittedDetailsBox" class="ty-details-box d-none">
+                <div class="ty-details-title">
+                    <i class="bi bi-person-lines-fill"></i> Your Submitted Details
+                </div>
+
+                <div id="rowName" class="ty-detail-row d-none">
+                    <span class="ty-detail-label"><i class="bi bi-person"></i> Name</span>
+                    <span id="valName" class="ty-detail-value"></span>
+                </div>
+
+                <div id="rowEmail" class="ty-detail-row d-none">
+                    <span class="ty-detail-label"><i class="bi bi-envelope"></i> Email</span>
+                    <span id="valEmail" class="ty-detail-value"></span>
+                </div>
+
+                <div id="rowPhone" class="ty-detail-row d-none">
+                    <span class="ty-detail-label"><i class="bi bi-telephone"></i> Phone Number</span>
+                    <span id="valPhone" class="ty-detail-value"></span>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="ty-actions">
+                <a href="index.html" class="btn-ty-primary">
+                    <i class="bi bi-arrow-left"></i> Back to Home
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Minimal Footer -->
+    <footer class="ty-footer">
+        <div class="container">
+            &copy; <span id="currentYear"></span> The Aryan School. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="./js/script.js"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            // Init AOS if loaded
+            if (typeof AOS !== "undefined") {
+                AOS.init({ once: true });
+            }
+
+            // Set current year
+            document.getElementById("currentYear").textContent = new Date().getFullYear();
+
+            // 1. Read from URL query parameters (?name=...&email=...&number=...)
+            const urlParams = new URLSearchParams(window.location.search);
+
+            // 2. Fallback: Read from localStorage / sessionStorage (if saved by LP form JS)
+            let storedData = {};
+            try {
+                const raw = sessionStorage.getItem("leadFormData") || localStorage.getItem("leadFormData");
+                if (raw) storedData = JSON.parse(raw);
+            } catch (e) { }
+
+            // Support common field naming conventions
+            const name = (
+                urlParams.get("name") ||
+                urlParams.get("full_name") ||
+                urlParams.get("student_name") ||
+                urlParams.get("parent_name") ||
+                storedData.name ||
+                ""
+            ).trim();
+
+            const email = (
+                urlParams.get("email") ||
+                urlParams.get("email_id") ||
+                storedData.email ||
+                ""
+            ).trim();
+
+            const phone = (
+                urlParams.get("phone") ||
+                urlParams.get("number") ||
+                urlParams.get("mobile") ||
+                urlParams.get("contact") ||
+                storedData.phone ||
+                storedData.number ||
+                ""
+            ).trim();
+
+            let hasAnyDetail = false;
+
+            if (name) {
+                document.getElementById("userGreetingName").textContent = ", " + name;
+                document.getElementById("valName").textContent = name;
+                document.getElementById("rowName").classList.remove("d-none");
+                hasAnyDetail = true;
+            }
+
+            if (email) {
+                document.getElementById("valEmail").textContent = email;
+                document.getElementById("rowEmail").classList.remove("d-none");
+                hasAnyDetail = true;
+            }
+
+            if (phone) {
+                document.getElementById("valPhone").textContent = phone;
+                document.getElementById("rowPhone").classList.remove("d-none");
+                hasAnyDetail = true;
+            }
+
+            // Show details card only if at least one field is available
+            if (hasAnyDetail) {
+                document.getElementById("submittedDetailsBox").classList.remove("d-none");
+            }
+        });
+    </script>
+</body>
+
+</html>

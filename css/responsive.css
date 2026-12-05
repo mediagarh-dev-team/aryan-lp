@@ -1,0 +1,705 @@
+/* Large screens jo 1440px se chhote hain: side me breathing space */
+@media (min-width: 1200px) and (max-width: 1499.98px) {
+    .container {
+        padding-inline: 56px;
+    }
+
+}
+
+@media (max-width: 1799.98px) {
+    .academics-sun {
+        left: -80px;
+        width: 140px;
+        height: 140px;
+    }
+}
+
+@media (max-width: 1499.98px) {
+    .academics-sun {
+        left: -95px;
+    }
+}
+
+@media (max-width: 1399.98px) {
+    .academics-grid {
+        --card-scale: .85;
+    }
+
+    .boarding-photo-main {
+        min-height: 548px;
+    }
+
+    .boarding-item {
+        gap: 16px;
+        min-height: 104px;
+        padding: 14px 18px;
+        font-size: 16px;
+    }
+
+    .boarding-icon {
+        width: 48px;
+        height: 48px;
+    }
+
+    .boarding-icon img {
+        width: 22px;
+        height: 22px;
+    }
+
+    .admission {
+        min-height: 0;
+        padding: 80px 0;
+    }
+
+    .admission-content {
+        padding: 32px 28px;
+    }
+
+    .admission-title {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 1199.98px) {
+    .about-title {
+        font-size: 38px;
+    }
+
+    .about-features {
+        gap: 20px 16px;
+    }
+
+    .about-features li {
+        gap: 10px;
+        font-size: 14px;
+    }
+
+    .options {
+        padding: 64px 0;
+    }
+
+    .options-title {
+        font-size: 34px;
+        margin-bottom: 40px;
+    }
+
+    .option-card {
+        height: 440px;
+    }
+
+    .academics-sun {
+        top: -45px;
+        left: auto;
+        right: -45px;
+        width: 130px;
+        height: 130px;
+    }
+
+    .academics-grid {
+        --card-scale: .72;
+    }
+
+    .academics-title {
+        font-size: 38px;
+    }
+
+    .boarding-title {
+        font-size: 38px;
+    }
+
+    .boarding-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .boarding-stack {
+        gap: 16px;
+    }
+
+    .boarding-photo-main {
+        min-height: 520px;
+    }
+
+    .boarding-info {
+        grid-column: 1 / -1;
+        margin-top: 8px;
+    }
+
+    .boarding-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .boarding-action {
+        text-align: center;
+    }
+}
+
+/* Chhoti height wale laptops (e.g. 1366 x 650) */
+@media (min-width: 992px) and (max-height: 700px) {
+    .hero-header {
+        padding-top: 18px;
+    }
+
+    .hero-logo img {
+        width: 120px;
+    }
+
+    .hero-title-light {
+        font-size: 38px;
+    }
+
+    .hero-title-bold {
+        font-size: 60px;
+    }
+
+    .hero-divider {
+        margin: 10px 0 16px;
+    }
+
+    .hero-text {
+        margin-bottom: 18px;
+    }
+
+    .hero-title-light {
+        font-size: 36px;
+    }
+}
+
+/* Tablet */
+@media (max-width: 991.98px) {
+    .boarding-info {
+        padding-left: 0;
+    }
+
+    .hero-content {
+        margin-top: auto;
+        padding-top: 28px;
+    }
+
+    .container {
+        padding-inline: 24px;
+    }
+
+    .about-features {
+        grid-template-columns: repeat(1, minmax(0, 1fr));
+    }
+
+    .about-features span {
+        max-width: 100%;
+    }
+
+    .about {
+        padding: 60px 0;
+    }
+
+    .hero-title-light {
+        font-size: 38px;
+    }
+
+    .hero-title-bold {
+        font-size: 42px;
+    }
+
+    .hero-bottom {
+        gap: 24px;
+    }
+
+    .hero-features {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding-bottom: 8px;
+    }
+
+    .academics {
+        padding: 60px 0;
+    }
+
+    .academics-head {
+        margin-bottom: 32px;
+    }
+
+    .academics-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .academics-col {
+        display: contents;
+    }
+
+    .academic-card {
+        height: 260px;
+    }
+
+    .admission {
+        padding: 56px 0;
+    }
+
+    .admission-card {
+        border-radius: 28px;
+    }
+
+    .admission-content {
+        padding: 28px 24px 36px;
+    }
+
+    .admission-media {
+        height: 500px;
+        border-radius: 20px;
+    }
+
+    .site-footer {
+        padding: 60px 0 32px;
+    }
+
+    .footer-bottom {
+        margin-top: 48px;
+    }
+
+    .enquiry,
+    .enquiry.is-open {
+        position: static;
+        width: auto;
+        max-height: none;
+        overflow: visible;
+        padding: 40px 16px;
+        border-radius: 0;
+        box-shadow: none;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        transition: none;
+        scroll-margin-top: 0;
+    }
+
+    .enquiry-card {
+        max-width: 440px;
+        margin: 0 auto;
+        padding: 28px 20px;
+        border-radius: 14px;
+        box-shadow: 0 10px 30px rgba(37, 44, 54, .08);
+    }
+
+    .enquiry-close {
+        display: none;
+    }
+
+    .enquiry-title {
+        margin-right: 0;
+        font-size: 20px;
+    }
+
+    .enquiry-subtitle {
+        max-width: none;
+        font-size: 14px;
+    }
+
+    .enquiry-form {
+        gap: 12px;
+    }
+
+    /* 16px: iPhone input par zoom nahi karega */
+    .enquiry-form .form-control,
+    .enquiry-form .form-select {
+        height: 48px;
+        font-size: 14px;
+    }
+
+    .enquiry-submit {
+        height: 50px;
+        font-size: 15px;
+    }
+
+    .enquiry-status {
+        font-size: 13px;
+    }
+
+    .enquiry-note {
+        font-size: 12px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767.98px) {
+    .enquiry {
+        background-color: var(--color-dark) !important;
+    }
+
+    .container {
+        padding-inline: 20px;
+    }
+
+    .hero-header {
+        padding-top: 20px;
+    }
+
+    .hero-logo {
+        margin-left: 0;
+    }
+
+    .hero-logo img {
+        width: 160px;
+    }
+
+    .hero-eyebrow {
+        font-size: 12px;
+    }
+
+    .hero-title-light {
+        font-size: clamp(26px, 8vw, 38px);
+    }
+
+
+    .hero-divider {
+        margin: 14px 0 18px;
+    }
+
+    .hero-subtitle {
+        font-size: 17px;
+    }
+
+    .hero-text {
+        font-size: 14.5px;
+        margin-bottom: 20px;
+    }
+
+    /* Features upar, button bottom me */
+    .hero-bottom {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 22px;
+    }
+
+    .hero-features {
+        min-height: 0;
+        padding: 0;
+        gap: 12px;
+    }
+
+    .hero-features li {
+        font-size: 13.5px;
+    }
+
+    .hero-features i {
+        font-size: 20px;
+    }
+
+    .btn-apply {
+        height: 56px;
+        font-size: 16px;
+        border-radius: 24px;
+    }
+
+    /* Side buttons chhote aur upar, taaki text ke upar na aayein */
+    .side-actions {
+        top: 80%;
+    }
+
+    .side-enquiry {
+        width: 34px;
+        height: 138px;
+        font-size: 12.5px;
+    }
+
+    .side-whatsapp,
+    .side-call {
+        width: 40px;
+        height: 40px;
+        font-size: 19px;
+    }
+
+    .boarding {
+        padding: 60px 0;
+    }
+
+    .boarding-head {
+        margin-bottom: 32px;
+    }
+
+    .boarding-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .boarding-photo-main {
+        min-height: 420px;
+    }
+
+    .boarding-stack {
+        grid-template-rows: none;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .boarding-stack .boarding-photo {
+        height: 200px;
+    }
+
+    .boarding-list {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+    }
+
+    .site-footer {
+        padding: 48px 0 28px;
+    }
+
+    .footer-logo {
+        margin-left: 0;
+    }
+
+    .footer-logo img {
+        width: 150px;
+    }
+
+    .footer-title {
+        font-size: 26px;
+        margin-bottom: 22px;
+    }
+
+    .footer-contact li {
+        gap: 14px;
+        font-size: 14.5px;
+    }
+
+    .footer-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 15px;
+    }
+
+    .btn-footer {
+        width: 100%;
+    }
+
+    .footer-bottom {
+        margin-top: 36px;
+        padding-top: 20px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .options {
+        padding: 48px 0;
+    }
+
+    .options-title {
+        font-size: clamp(24px, 7.5vw, 30px);
+        margin-bottom: 28px;
+    }
+
+    .options-row {
+        --bs-gutter-y: 16px;
+    }
+
+    .option-card {
+        height: 360px;
+    }
+
+    .option-card-title {
+        font-size: 22px;
+    }
+
+    .academics {
+        padding: 48px 0;
+    }
+
+    .academics-sun {
+        width: 100px;
+        height: 100px;
+        top: -40px;
+        right: -40px;
+    }
+
+    .academics-eyebrow {
+        font-size: 12px;
+    }
+
+    .academics-title {
+        font-size: clamp(28px, 8.5vw, 36px);
+    }
+
+    .academics-text {
+        font-size: 15px;
+    }
+
+    .academics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .academic-card {
+        height: 220px;
+    }
+
+    .academic-card-title {
+        left: 18px;
+        bottom: 16px;
+        font-size: 20px;
+    }
+
+    .academics-action {
+        margin-top: 28px;
+    }
+
+    .btn-explore {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .boarding {
+        padding: 48px 0;
+    }
+
+    .boarding-title {
+        font-size: clamp(26px, 8vw, 36px);
+    }
+
+    .boarding-text {
+        font-size: 15px;
+    }
+
+    .boarding-photo-main {
+        min-height: 380px;
+    }
+
+    .boarding-stack {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .boarding-badge {
+        left: 12px;
+        bottom: 14px;
+        max-width: calc(100% - 24px);
+        font-size: 12.5px;
+    }
+
+    .boarding-item {
+        min-height: 0;
+        font-size: 15px;
+    }
+
+    .btn-boarding {
+        width: 100%;
+    }
+
+    .admission {
+        padding: 40px 0;
+    }
+
+    .admission-card {
+        padding: 8px;
+        border-radius: 22px;
+    }
+
+    .admission-content {
+        padding: 20px 12px 28px;
+    }
+
+    .admission-eyebrow {
+        gap: 10px;
+        font-size: 12px;
+    }
+
+    .admission-eyebrow::before {
+        width: 30px;
+    }
+
+    .admission-title {
+        font-size: clamp(26px, 8.5vw, 36px);
+    }
+
+    .admission-text {
+        font-size: 15px;
+        margin-bottom: 24px;
+    }
+
+    .btn-admission {
+        width: 100%;
+        padding-inline: 12px;
+        font-size: 14px;
+    }
+
+    .admission-media {
+        height: auto;
+        border-radius: 16px;
+    }
+
+    .admission-photo {
+        position: static;
+        display: block;
+        height: 240px;
+    }
+
+    .admission-badge {
+        top: 12px;
+        left: 12px;
+        font-size: 12px;
+    }
+
+    .admission-process {
+        position: static !important;
+        padding: 20px 16px;
+        border-radius: 0;
+        background: black;
+    }
+
+    .admission-process ol {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px;
+    }
+
+
+    .enquiry-card {
+        padding-inline: 24px;
+    }
+}
+
+/* Mobile landscape */
+@media (max-height: 500px) and (orientation: landscape) {
+    .side-enquiry {
+        height: 130px;
+    }
+
+    .about {
+        padding: 48px 0;
+    }
+
+    .about-title {
+        font-size: clamp(28px, 8.5vw, 36px);
+        margin-bottom: 18px;
+    }
+
+    .about-text {
+        font-size: 15px;
+        margin-bottom: 24px;
+    }
+
+    .about-features {
+        gap: 16px;
+        margin-bottom: 28px;
+    }
+
+    .btn-enquire {
+        width: 100%;
+    }
+}
+
+/* Jinhone motion band kiya hai unke liye */
+@media (prefers-reduced-motion: reduce) {
+    [data-aos] {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+
+    .options *,
+    .options *::before,
+    .options *::after {
+        transition: none !important;
+    }
+
+    .academics-sun {
+        animation: none;
+    }
+}

@@ -1,0 +1,1341 @@
+/* =========================================
+   Variables
+========================================= */
+:root {
+  /* Fonts */
+  --font-heading: "Manrope", sans-serif;
+  --font-body: "DM Sans", sans-serif;
+
+  /* Layout */
+  --container-width: 1320px;
+
+  /* Colors */
+  --color-yellow: #FFD11A;
+  --color-red: #D9363E;
+  --color-blue: #2166C1;
+  --color-dark: #252C36;
+  --color-dark2: #1A1A1A;
+  --color-light-blue: #2986FD;
+  --color-ice: #EAF2FC;
+  --color-cream: #F5F3ED;
+  --color-white: #FFFFFF;
+  --color-whatsapp: #25D366;
+}
+
+/* =========================================
+   Base
+========================================= */
+body {
+  margin: 0;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  max-width: var(--container-width);
+}
+
+.hero-container {
+  max-width: 1420px !important;
+}
+
+.font-manrope {
+  font-family: var(--font-heading);
+}
+
+.font-dmsans {
+  font-family: var(--font-body);
+}
+
+/* =========================================
+   Hero
+========================================= */
+.enquiry {
+  z-index: 9998 !important;
+}
+
+.side-actions {
+  z-index: 9999 !important;
+}
+
+.hero {
+  min-height: 100vh;
+  min-height: 100svh;
+  isolation: isolate;
+  background-color: var(--color-dark);
+}
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(359deg, rgba(0, 0, 0, 0.60) 4.29%, rgba(0, 0, 0, 0.20) 97.68%);
+}
+
+/* Logo */
+.hero-header {
+  padding-top: 28px;
+}
+
+.hero-logo {
+  display: inline-block;
+  margin-left: 12px;
+}
+
+.hero-logo img {
+  display: block;
+  width: 208px;
+  aspect-ratio: 208/93;
+  height: auto;
+}
+
+.hero-content {
+  margin-top: auto;
+  padding-top: 40px;
+}
+
+.hero-eyebrow {
+  gap: 12px;
+  margin-bottom: 14px;
+  font-size: 14px;
+  letter-spacing: 1.96px;
+  color: var(--color-yellow);
+}
+
+.hero-eyebrow::before {
+  content: "";
+  width: 40px;
+  height: 2px;
+  background: var(--color-yellow);
+}
+
+.hero-title span {
+  display: block;
+}
+
+.hero-title-light {
+  font-size: 56px;
+  font-weight: 300;
+  letter-spacing: -0.84px;
+}
+
+.hero-title-bold {
+  color: #FFD11A;
+  font-size: 90px;
+  letter-spacing: -1.35px;
+  font-weight: 800;
+}
+
+.hero-divider {
+  height: 1px;
+  margin: 15px 0 26px;
+  background: rgba(255, 255, 255, 0.30);
+}
+
+.hero-subtitle {
+  margin-bottom: 12px;
+  font-size: 22px;
+
+}
+
+.hero-text {
+  max-width: 550px;
+  margin-bottom: 30px;
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Apply button + features */
+.hero-bottom {
+  display: flex;
+  align-items: flex-end;
+  gap: 40px;
+}
+
+.btn-apply {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  height: 65px;
+  padding: 0 40px;
+  border-radius: 24px 24px 0 0;
+  background: var(--color-yellow);
+  color: var(--color-dark2);
+  font-size: 20px;
+  text-decoration: none;
+  transition: background-color .3s, color .3s;
+}
+
+.btn-apply:hover,
+.btn-apply:focus-visible {
+  background: #e6bc14;
+  color: var(--color-dark2);
+}
+
+.hero-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 40px;
+  min-height: 56px;
+  align-items: center;
+  align-content: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hero-features li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14.5px;
+}
+
+.hero-features i {
+  font-size: 24px;
+  line-height: 1;
+  color: var(--color-yellow);
+  opacity: .8;
+}
+
+/* =========================================
+   Sticky side buttons
+========================================= */
+.side-actions {
+  position: fixed;
+  top: 41%;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.side-enquiry {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 162px;
+  background: var(--color-red);
+  color: var(--color-white);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  /* text neeche se upar */
+  /* rotate ke baad ye visually left corners bante hain */
+  border-radius: 0 10px 10px 0;
+}
+
+.side-whatsapp,
+.side-call {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 8px 0 0 8px;
+  color: var(--color-white);
+  font-size: 24px;
+}
+
+.side-whatsapp {
+  background: var(--color-whatsapp);
+}
+
+.side-call {
+  background-color: #004583;
+  /* Theme ke hisaab se blue ya koi bhi color rakh sakte hain */
+}
+
+.side-enquiry:hover,
+.side-whatsapp:hover {
+  color: var(--color-white);
+  filter: brightness(1.1);
+}
+
+.about {
+  padding: 80px 0;
+  background-color: var(--color-cream);
+  color: var(--color-dark);
+}
+
+.about-eyebrow {
+  gap: 12px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: var(--color-blue);
+}
+
+.about-eyebrow::before {
+  content: "";
+  width: 46px;
+  height: 2px;
+  background: var(--color-yellow);
+}
+
+.about-title {
+  margin-bottom: 28px;
+  font-size: 46px;
+  line-height: 1.2;
+  letter-spacing: -0.69px;
+}
+
+.about-title span {
+  display: block;
+}
+
+.about-title-light {
+  font-weight: 300;
+}
+
+.about-title-bold {
+  color: var(--color-blue);
+}
+
+.about-text {
+  max-width: 540px;
+  margin-bottom: 32px;
+  font-size: 16px;
+  line-height: 1.7;
+  opacity: .85;
+}
+
+.about-features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px 30px;
+  max-width: 580px;
+  margin-bottom: 36px;
+}
+
+.about-features li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.about-features img {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+}
+
+.about-features span {
+  max-width: 215px;
+}
+
+.btn-enquire {
+  min-width: 254px;
+  min-height: 52px;
+  padding: 12px 26px;
+  border-radius: 8px;
+  background: var(--color-red);
+  color: var(--color-white);
+  font-size: 15px;
+  transition: background-color .3s;
+}
+
+.btn-enquire:hover,
+.btn-enquire:focus-visible {
+  background: var(--color-blue);
+  color: var(--color-white);
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 708px;
+  height: auto;
+}
+
+.options {
+  --option-speed: .5s;
+  min-height: 720px;
+  padding: 84px 0;
+  isolation: isolate;
+  background-color: var(--color-light-blue);
+}
+
+/* Background layers */
+.options-bgs {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.options-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  opacity: 0;
+  transform: scale(1.06);
+  transition: opacity var(--option-speed) ease, transform 1s ease;
+}
+
+.options-bg.is-visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* photo background par halka dark tint */
+.options-bgs::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(37, 44, 54, .30);
+  opacity: 0;
+  transition: opacity var(--option-speed) ease;
+}
+
+.options.has-active .options-bgs::after {
+  opacity: 1;
+}
+
+.options-title {
+  margin-bottom: 56px;
+  font-size: 38px;
+  line-height: 1.25;
+}
+
+.options-row {
+  --bs-gutter-x: 20px;
+  --bs-gutter-y: 20px;
+}
+
+/* Card */
+.option-card {
+  height: 498px;
+  border-radius: 14px;
+  isolation: isolate;
+  transition: background-color var(--option-speed) ease, box-shadow var(--option-speed) ease;
+}
+
+.option-card:hover,
+.option-card:focus {
+  color: var(--color-white);
+}
+
+.option-card-img {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity var(--option-speed) ease;
+}
+
+/* neeche gradient (title padhne ke liye) */
+.option-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(to top, rgba(18, 24, 34, .80) 0%, rgba(18, 24, 34, 0) 45%);
+  transition: opacity var(--option-speed) ease;
+}
+
+/* border */
+.option-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(255, 255, 255, .45);
+  border-radius: inherit;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--option-speed) ease;
+}
+
+/* Title: default me neeche, active me upar slide */
+.option-card-head {
+  position: absolute;
+  top: calc(100% - 25px);
+  left: 25px;
+  right: 25px;
+  transform: translateY(-100%);
+  transition: top var(--option-speed) ease, transform var(--option-speed) ease;
+}
+
+.option-card-title {
+  font-size: 25px;
+  line-height: 1.12;
+}
+
+.option-card-arrow {
+  position: absolute;
+  top: -4px;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border: 1px solid var(--color-white);
+  border-radius: 50%;
+  font-size: 22px;
+  opacity: 0;
+  transform: rotate(-45deg) scale(.6);
+  transition: opacity var(--option-speed) ease, transform var(--option-speed) ease;
+}
+
+.option-card-text {
+  position: absolute;
+  left: 25px;
+  right: 25px;
+  bottom: 40px;
+  font-size: 14.5px;
+  line-height: 1.5;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity .3s ease, transform var(--option-speed) ease;
+}
+
+/* ---------- Jab koi card active ho ---------- */
+
+/* sab cards ki photo hat jaye, background dikhe */
+.options.has-active .option-card-img,
+.options.has-active .option-card::before {
+  opacity: 0;
+}
+
+.options.has-active .option-card {
+  background-color: rgba(37, 44, 54, .28);
+}
+
+.options.has-active .option-card::after {
+  opacity: 1;
+}
+
+/* active card: solid blue */
+/* Default active state */
+.options.has-active .option-card.is-active,
+.option-card:hover {
+  box-shadow: 0 18px 40px rgba(0, 0, 0, .18);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, color 0.3s ease;
+}
+
+/* 1. Residential Boarding */
+.options-row>div:nth-child(1) .options.has-active .option-card.is-active,
+.options-row>div:nth-child(1) .option-card:hover {
+  background-color: rgba(20, 120, 255, 0.90);
+}
+
+/* 2. Weekly Boarding */
+.options-row>div:nth-child(2) .options.has-active .option-card.is-active,
+.options-row>div:nth-child(2) .option-card:hover {
+  background-color: rgba(14, 79, 196, 0.90);
+}
+
+/* 3. Day Boarding */
+.options-row>div:nth-child(3) .options.has-active .option-card.is-active,
+.options-row>div:nth-child(3) .option-card:hover {
+  background-color: rgba(255, 200, 61, 0.90);
+  color: var(--color-dark2) !important;
+}
+
+/* 4. Day School */
+.options-row>div:nth-child(4) .options.has-active .option-card.is-active,
+.options-row>div:nth-child(4) .option-card:hover {
+  background-color: rgba(10, 42, 107, 0.90);
+}
+
+.options.has-active .option-card.is-active::after {
+  opacity: 0;
+}
+
+.option-card.is-active .option-card-head {
+  top: 31px;
+  transform: translateY(0);
+}
+
+.option-card.is-active .option-card-title {
+  padding-right: 70px;
+}
+
+.option-card.is-active .option-card-arrow {
+  opacity: 1;
+  transform: none;
+}
+
+.option-card.is-active .option-card-text {
+  opacity: 1;
+  transform: none;
+  transition-delay: .2s;
+}
+
+.option-card:focus-visible {
+  outline: 3px solid var(--color-yellow);
+  outline-offset: 3px;
+}
+
+.academics {
+  padding: 76px 0 72px;
+  background-color: var(--color-cream);
+  color: var(--color-dark);
+}
+
+/* Sun: container ke left me, chhoti screen par kinare se kata hua */
+.academics-sun {
+  top: 44px;
+  left: calc(50% - 936px);
+  width: 215px;
+  height: 215px;
+  pointer-events: none;
+  animation: sun-spin 40s linear infinite;
+}
+
+@keyframes sun-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.academics-head {
+  margin-bottom: 44px;
+}
+
+.academics-eyebrow {
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: var(--color-blue);
+}
+
+.academics-eyebrow::before {
+  content: "";
+  flex-shrink: 0;
+  width: 46px;
+  height: 2px;
+  background: var(--color-yellow);
+}
+
+.academics-title {
+  font-size: 46px;
+  line-height: 1.18;
+  letter-spacing: -0.69px;
+}
+
+.academics-title-light {
+  font-weight: 300;
+}
+
+.academics-title-bold {
+  color: var(--color-blue);
+}
+
+.academics-text {
+  max-width: 570px;
+  font-size: 16px;
+  line-height: 1.7;
+  opacity: .85;
+}
+
+/* Mosaic grid */
+.academics-grid {
+  --card-scale: 1;
+  display: grid;
+  grid-template-columns: 453fr 492fr 413fr;
+  gap: 20px;
+}
+
+.academics-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.academic-card {
+  height: calc(var(--h) * var(--card-scale) * 1px);
+  border-radius: 12px;
+  isolation: isolate;
+}
+
+.academic-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s ease;
+}
+
+.academic-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(18, 24, 34, .78) 0%, rgba(18, 24, 34, 0) 48%);
+}
+
+.academic-card:hover img {
+  transform: scale(1.08);
+}
+
+.academic-card-title {
+  left: 24px;
+  right: 24px;
+  bottom: 22px;
+  z-index: 1;
+  font-size: 22px;
+  transition: transform .4s ease;
+}
+
+.academic-card:hover .academic-card-title {
+  transform: translateY(-6px);
+}
+
+/* Button */
+.academics-action {
+  margin-top: 46px;
+}
+
+.btn-explore {
+  min-width: 306px;
+  min-height: 52px;
+  padding: 12px 26px;
+  border-radius: 8px;
+  background: var(--color-red);
+  color: var(--color-white);
+  font-size: 15px;
+  transition: background-color .3s;
+}
+
+.btn-explore:hover,
+.btn-explore:focus-visible {
+  background: var(--color-blue);
+  color: var(--color-white);
+}
+
+.boarding {
+  padding: 70px 0 78px;
+  background-color: var(--color-ice);
+  color: var(--color-dark);
+}
+
+.boarding-head {
+  margin-bottom: 44px;
+}
+
+.boarding-eyebrow {
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: var(--color-blue);
+}
+
+.boarding-eyebrow::before {
+  content: "";
+  width: 46px;
+  height: 2px;
+  background: var(--color-yellow);
+}
+
+.boarding-title {
+  font-size: 46px;
+  line-height: 1.18;
+  letter-spacing: -0.69px;
+}
+
+.boarding-title-light {
+  font-weight: 300;
+}
+
+.boarding-title-bold {
+  color: var(--color-light-blue);
+}
+
+.boarding-text {
+  max-width: 550px;
+  font-size: 16px;
+  line-height: 1.7;
+  opacity: .85;
+}
+
+/* Layout: badi image | 2 images | cards */
+.boarding-grid {
+  display: grid;
+  grid-template-columns: 394fr 414fr 549fr;
+  gap: 20px;
+}
+
+.boarding-photo {
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+/* absolute img: photo ki apni height layout ko kheenche nahi */
+.boarding-photo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .6s ease;
+}
+
+.boarding-photo:hover img {
+  transform: scale(1.06);
+}
+
+.boarding-stack {
+  display: grid;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  min-width: 0;
+}
+
+.boarding-stack .boarding-photo {
+  position: relative;
+}
+
+.boarding-photo-main {
+  min-height: 632px;
+}
+
+.boarding-badge {
+  left: 20px;
+  bottom: 22px;
+  gap: 10px;
+  max-width: calc(100% - 40px);
+  padding: 9px 18px;
+  border-radius: 30px;
+  background: var(--color-white);
+  font-size: 13.5px;
+}
+
+.boarding-badge::before {
+  content: "";
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-blue);
+}
+
+/* Cards */
+.boarding-info {
+  gap: 20px;
+  padding-left: 20px;
+  min-width: 0;
+}
+
+.boarding-list {
+  display: grid;
+  gap: 14px;
+}
+
+.boarding-item {
+  gap: 20px;
+  min-height: 124px;
+  padding: 18px 24px;
+  border: 1px solid rgba(41, 134, 253, .22);
+  border-radius: 10px;
+  background: var(--color-white);
+  font-size: 19px;
+  line-height: 1.45;
+}
+
+.boarding-item::after {
+  content: "\F138";
+  /* Bootstrap bi-arrow-right */
+  font-family: "bootstrap-icons";
+  margin-left: auto;
+  padding-left: 14px;
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--color-white);
+  opacity: 0;
+  transform: translateX(-6px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.boarding-item:hover {
+  border: 1px solid #2166C1;
+  background: #2166C1;
+}
+
+.boarding-item:hover p {
+  color: var(--color-white);
+}
+
+.boarding-item:hover .boarding-icon {
+  background-color: #FFFFFF;
+}
+
+.boarding-item:hover .boarding-icon svg path {
+  stroke: #2166C1;
+}
+
+.boarding-item:hover::after {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.boarding-item strong {
+  font-weight: 700;
+}
+
+.boarding-icon {
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  background: var(--color-blue);
+}
+
+.boarding-icon img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+.btn-boarding {
+  min-width: 216px;
+  min-height: 52px;
+  padding: 12px 26px;
+  border-radius: 8px;
+  background: var(--color-red);
+  color: var(--color-white);
+  font-size: 15px;
+  transition: background-color .3s;
+}
+
+.btn-boarding:hover,
+.btn-boarding:focus-visible {
+  background: var(--color-blue);
+  color: var(--color-white);
+}
+
+.admission {
+  min-height: 750px;
+  padding: 97px 0;
+  background: var(--color-dark) url("../images/AdmissionsanContact.webp") center / cover no-repeat;
+  color: var(--color-dark);
+}
+
+.admission-card {
+  padding: 12px;
+  border-radius: 40px;
+  background: var(--color-white);
+}
+
+.admission-content {
+  width: 100%;
+  padding: 40px 40px 40px 52px;
+}
+
+.admission-eyebrow {
+  gap: 16px;
+  margin-bottom: 20px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  color: var(--color-blue);
+}
+
+.admission-eyebrow::before {
+  content: "";
+  flex-shrink: 0;
+  width: 48px;
+  height: 3px;
+  background: var(--color-yellow);
+}
+
+.admission-title {
+  margin-bottom: 20px;
+  font-size: 48px;
+  line-height: 1.18;
+  letter-spacing: -0.72px;
+}
+
+.admission-title-light {
+  font-weight: 300;
+}
+
+.admission-title-bold {
+  color: var(--color-light-blue);
+}
+
+.admission-text {
+  max-width: 580px;
+  margin-bottom: 30px;
+  font-size: 16px;
+  line-height: 1.6;
+  opacity: .8;
+}
+
+.admission-actions {
+  gap: 14px;
+}
+
+.btn-admission {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 12px 27px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color .3s, color .3s, border-color .3s;
+}
+
+.btn-admission i {
+  font-size: 18px;
+}
+
+.btn-admission-red {
+  background: var(--color-red);
+  color: var(--color-white);
+}
+
+.btn-admission-red:hover,
+.btn-admission-red:focus-visible {
+  background: var(--color-blue);
+  color: var(--color-white);
+}
+
+.btn-admission-outline {
+  border-color: var(--color-blue);
+  color: var(--color-blue);
+}
+
+.btn-admission-outline:hover,
+.btn-admission-outline:focus-visible {
+  background: var(--color-blue);
+  color: var(--color-white);
+}
+
+/* Right side */
+.admission-media {
+  height: 532px;
+  overflow: hidden;
+  border-radius: 28px;
+}
+
+.admission-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.admission-badge {
+  top: 24px;
+  left: 24px;
+  gap: 10px;
+  padding: 8px 18px;
+  border-radius: 30px;
+  background: var(--color-white);
+  font-size: 14px;
+}
+
+.admission-badge::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-blue);
+}
+
+/* Glass box */
+.admission-process {
+  left: 24px;
+  right: 24px;
+  bottom: 24px;
+  padding: 24px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(27, 35, 48, 0.50);
+  backdrop-filter: blur(12px);
+}
+
+.admission-process h3 {
+  margin-bottom: 18px;
+  font-size: 19px;
+}
+
+.admission-process ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px 24px;
+}
+
+.admission-process li {
+  gap: 12px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.admission-step {
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  background: var(--color-white);
+  color: var(--color-blue);
+  font-size: 13px;
+}
+
+.site-footer {
+  padding: 84px 0 36px;
+  background-color: var(--color-ice);
+  color: var(--color-dark);
+}
+
+.footer-logo {
+  margin: 0 0 28px 14px;
+}
+
+.footer-logo img {
+  display: block;
+  width: 168px;
+  height: auto;
+}
+
+.footer-text {
+  max-width: 330px;
+  margin-bottom: 30px;
+  font-size: 15px;
+  line-height: 1.65;
+  opacity: .75;
+}
+
+.btn-footer {
+  min-width: 234px;
+  min-height: 50px;
+  padding: 12px 26px;
+  border-radius: 8px;
+  background: var(--color-red);
+  color: var(--color-white);
+  font-size: 15px;
+  transition: background-color .3s;
+}
+
+.btn-footer:hover,
+.btn-footer:focus-visible {
+  background: var(--color-blue);
+  color: var(--color-white);
+}
+
+.footer-title {
+  margin-bottom: 28px;
+  font-size: 32px;
+  font-weight: 300;
+  line-height: 1.3;
+  letter-spacing: -0.5px;
+}
+
+.footer-title strong {
+  font-weight: 700;
+  color: var(--color-blue);
+}
+
+.footer-contact {
+  display: grid;
+  gap: 20px;
+}
+
+.footer-contact li {
+  gap: 18px;
+  font-size: 15.5px;
+  line-height: 1.75;
+}
+
+.footer-contact li>div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.footer-contact a {
+  color: var(--color-dark);
+  text-decoration: none;
+  transition: color .3s;
+}
+
+.footer-contact a:hover,
+.footer-contact a:focus-visible {
+  color: var(--color-blue);
+}
+
+.footer-icon {
+  flex-shrink: 0;
+  width: 46px;
+  height: 46px;
+  border: 1px solid rgba(33, 102, 193, .16);
+  background: var(--color-white);
+  color: var(--color-blue);
+  font-size: 17px;
+  transition: background-color .3s, color .3s;
+}
+
+.footer-contact li:hover .footer-icon {
+  background: var(--color-blue);
+  color: var(--color-white);
+}
+
+.footer-label {
+  font-size: 12px;
+  letter-spacing: .8px;
+  opacity: .65;
+}
+
+.footer-bottom {
+  margin-top: 70px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(37, 44, 54, .12);
+  font-size: 13px;
+  color: rgba(37, 44, 54, .7);
+}
+
+/* =========================================
+   Admission Enquiry Form
+========================================= */
+/* Desktop: side buttons ke left me fixed panel */
+.enquiry {
+  position: fixed;
+  top: min(21%, calc(100vh - 360px));
+  right: 57px;
+  width: 360px;
+  max-height: calc(100vh - 20px);
+  overflow-y: auto;
+  border-radius: 12px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, .22);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateX(calc(100% + 60px));
+  transition: transform .5s ease, opacity .4s ease, visibility 0s linear .5s;
+}
+
+.enquiry.is-open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateX(0);
+  transition: transform .5s ease, opacity .4s ease;
+}
+
+.enquiry-card {
+  position: relative;
+  padding: 20px;
+  background: var(--color-white);
+  color: var(--color-dark);
+}
+
+.enquiry-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 27px;
+  height: 27px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-ice);
+  color: var(--color-dark);
+  font-size: 11px;
+}
+
+.enquiry-title {
+  margin: 0 34px 6px 0;
+  font-size: 17.5px;
+  line-height: 1.3;
+}
+
+.enquiry-subtitle {
+  max-width: 190px;
+  margin-bottom: 14px;
+  font-size: 11.5px;
+  line-height: 1.4;
+  opacity: .7;
+}
+
+.enquiry-form {
+  display: grid;
+  gap: 10px;
+}
+
+.enquiry-form .form-control,
+.enquiry-form .form-select {
+  height: 38px;
+  padding-block: 6px;
+  border-color: #D9DDE3;
+  border-radius: 8px;
+  color: var(--color-dark);
+  font-size: 12.5px;
+}
+
+.enquiry-form .form-control:focus,
+.enquiry-form .form-select:focus {
+  border-color: var(--color-blue);
+  box-shadow: 0 0 0 3px rgba(33, 102, 193, .15);
+}
+
+.enquiry-submit {
+  height: 41px;
+  margin-top: 2px;
+  border: 0;
+  border-radius: 6px;
+  background: var(--color-red);
+  color: var(--color-white);
+  font-size: 12.5px;
+  transition: background-color .3s;
+}
+
+.enquiry-submit:hover,
+.enquiry-submit:focus-visible {
+  background: var(--color-blue);
+}
+
+.enquiry-submit:disabled {
+  opacity: .7;
+}
+
+.enquiry-status {
+  margin: 0;
+  font-size: 11.5px;
+  text-align: center;
+}
+
+.enquiry-status:empty {
+  display: none;
+}
+
+.enquiry-note {
+  margin: 12px 0 0;
+  font-size: 10px;
+  line-height: 1.4;
+  text-align: center;
+  opacity: .65;
+}

@@ -1,0 +1,33 @@
+Options -Indexes
+
+# ── Enable Rewrite Engine ─────────────────────────────────────────────
+RewriteEngine On
+
+# ── Force HTTPS ───────────────────────────────────────────────────────
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# ── Default Directory Index ───────────────────────────────────────────
+DirectoryIndex index.html
+
+# ── Remove trailing slash (except root) ──────────────────────────────
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)/$ /$1 [L,R=301]
+
+# ── Canonical: redirect /page.html → /page (and /index → /) ──────────
+RewriteCond %{THE_REQUEST} \s/+index(?:\.html)?[\s?] [NC]
+RewriteRule ^index(?:\.html)?$ / [L,R=301]
+
+RewriteCond %{THE_REQUEST} \s/+(.+?)\.html[\s?] [NC]
+RewriteRule ^ /%1 [L,R=301]
+
+# ── Serve .html pages without the .html extension ────────────────────
+# Skip if the request already maps to a real file or directory
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+# Try appending .html
+RewriteCond %{DOCUMENT_ROOT}/$1.html -f
+RewriteRule ^([^.]+)$ /$1.html [L]
+
+# ── Custom error pages ────────────────────────────────────────────────
+ErrorDocument 404 /index.html

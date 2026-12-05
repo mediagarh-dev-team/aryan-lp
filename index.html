@@ -1,0 +1,669 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="./images/Logo.webp" />
+  <title>Aryan School LP</title>
+  <meta name="description"
+    content="The Aryan School - CISCE-affiliated co-educational school with Day School, Day Boarding and Residential options." />
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Manrope:wght@200..800&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5 + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/swiper@11.1.14/swiper-bundle.min.css" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <!-- Custom -->
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/responsive.css" rel="stylesheet" />
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NT54ZH5J"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+  </script>
+</head>
+
+<body>
+
+  <!-- ========== Hero Section ========== -->
+  <section class="hero position-relative d-flex flex-column overflow-hidden text-white">
+
+    <!-- Background video -->
+    <video class="hero-video" autoplay muted loop playsinline preload="auto" aria-hidden="true">
+      <source src="./images/hero-bg-video.mp4" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+
+    <!-- Header / Logo -->
+    <header class="hero-header">
+      <div class="container">
+        <a href="#" class="hero-logo" data-aos="fade-down">
+          <img src="./images/Logo.webp" alt="The Aryan School">
+        </a>
+      </div>
+    </header>
+
+    <!-- Content -->
+    <div class="hero-content">
+      <div class="hero-container container">
+
+        <span class="hero-eyebrow d-flex align-items-center text-uppercase fw-semibold font-manrope"
+          data-aos="fade-right">The Aryan
+          School</span>
+
+        <h1 class="hero-title m-0 font-manrope" data-aos="fade-up" data-aos-delay="100">
+          <span class="hero-title-light text-white">Empowering Minds,</span>
+          <span class="hero-title-bold text-uppercase">Shaping Futures</span>
+        </h1>
+
+        <div class="hero-divider" data-aos="fade-right" data-aos-delay="200"></div>
+
+        <h2 class="hero-subtitle text-white font-manrope fw-semibold" data-aos="fade-up" data-aos-delay="250">
+          Where Learning, Care and Growth Come Together
+        </h2>
+
+        <p class="hero-text font-dmsans" data-aos="fade-up" data-aos-delay="300">
+          The Aryan School offers a supportive environment where students
+          grow through academics, sports and creative activities.
+        </p>
+
+        <div class="hero-bottom" data-aos="fade-up" data-aos-delay="350">
+          <a href="#enquiry" class="btn-apply font-dmsans fw-semibold">
+            <img src="./images/Pencil Icon.webp" alt="Pencil Icon" /></i> Apply Now
+          </a>
+
+          <ul class="hero-features text-white font-dmsans fw-medium">
+            <li>
+              <img src="./images/Sun Icon.webp" alt="Sun Icon" />
+              CISCE-affiliated co-educational school
+            </li>
+            <li>
+              <img src="./images/Sun Icon.webp" />
+              Day School, Day Boarding and Residential options
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <!-- Form -->
+  <div class="enquiry" id="enquiry">
+    <div class="enquiry-card" role="dialog" aria-labelledby="enquiryTitle">
+      <button type="button" class="enquiry-close" aria-label="Close enquiry form">
+        <i class="bi bi-x-lg" aria-hidden="true"></i>
+      </button>
+
+      <h2 class="enquiry-title font-manrope fw-bold" id="enquiryTitle">Admission Enquiry</h2>
+      <p class="enquiry-subtitle font-dmsans">Share your details and our team will call you back.</p>
+
+      <form class="enquiry-form font-dmsans" novalidate>
+        <input type="text" class="form-control" name="name" placeholder="Full Name" aria-label="Full Name"
+          autocomplete="name" required>
+
+        <input type="tel" class="form-control" name="phone" placeholder="Phone Number" aria-label="Phone Number"
+          inputmode="numeric" autocomplete="tel-national" pattern="[6-9][0-9]{9}" title="10 digit mobile number"
+          required>
+
+        <input type="email" class="form-control" name="email" placeholder="Email Address" aria-label="Email Address"
+          autocomplete="email" required>
+
+        <select class="form-select" name="grade" aria-label="Grade" required>
+          <option value="" selected disabled>Select Grade</option>
+          <option value="Primary">Primary</option>
+          <option value="KG">KG</option>
+          <option value="Class 1">Class 1</option>
+          <option value="Class 2">Class 2</option>
+          <option value="Class 3">Class 3</option>
+          <option value="Class 4">Class 4</option>
+          <option value="Class 5">Class 5</option>
+          <option value="Class 6">Class 6</option>
+          <option value="Class 7">Class 7</option>
+          <option value="Class 8">Class 8</option>
+          <option value="Class 9">Class 9</option>
+          <option value="Class 10">Class 10</option>
+          <option value="Class 11">Class 11</option>
+          <option value="Class 12">Class 12</option>
+        </select>
+
+        <input type="text" class="form-control" name="state" placeholder="State" aria-label="State"
+          autocomplete="address-level1" required>
+
+        <input type="text" class="form-control" name="city" placeholder="City" aria-label="City"
+          autocomplete="address-level2" required>
+
+        <select class="form-select" name="option_looking_for" aria-label="Option Looking For" required>
+          <option value="" selected disabled>Option Looking For</option>
+          <option value="Day School">Day School</option>
+          <option value="Day Boarding">Day Boarding</option>
+          <option value="Weekly Boarding">Weekly Boarding</option>
+          <option value="Residential Boarding">Residential Boarding</option>
+        </select>
+
+        <button type="submit" class="enquiry-submit fw-bold">Submit Enquiry</button>
+        <p class="enquiry-status" role="status"></p>
+      </form>
+
+      <p class="enquiry-note font-dmsans">By submitting, you agree to be contacted by The Aryan School.</p>
+    </div>
+  </div>
+
+  <!-- Sticky side buttons (AOS wrapper par nahi, taaki position fixed sahi rahe) -->
+  <div class="side-actions ">
+    <a href="#enquiry" class="side-enquiry d-none d-md-flex">Admission Enquiry</a>
+    <a href="https://wa.me/918439311942?text=Hi%2C%20I%27m%20interested%20in%20The%20Aryan%20School.%20Please%20connect%20me%20with%20a%20counsellor%20for%20fees%20%26%20admission%20details."
+      class="side-whatsapp" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+      <i class="bi bi-whatsapp" aria-hidden="true"></i>
+    </a>
+    <a href="tel:+918439311942" class="side-call" aria-label="Call Us">
+      <i class="bi bi-telephone" aria-hidden="true"></i>
+    </a>
+  </div>
+  <main>
+    <section class="about position-relative overflow-hidden">
+      <div class="container">
+        <div class="row align-items-center gy-5 gx-lg-4">
+
+          <!-- Left content -->
+          <div class="col-lg-6">
+            <span class="about-eyebrow d-flex align-items-center text-uppercase fw-semibold font-manrope"
+              data-aos="fade-right">About The School</span>
+
+            <h2 class="about-title font-manrope" data-aos="fade-up" data-aos-delay="100">
+              <span class="about-title-light">A School That Helps</span>
+              <span class="about-title-bold fw-bold">Every Child Grow</span>
+            </h2>
+
+            <p class="about-text font-dmsans" data-aos="fade-up" data-aos-delay="150">
+              Established in 2001, The Aryan School is a co-educational CISCE-affiliated school
+              in Dehradun, offering ICSE and ISC education.
+            </p>
+
+            <ul class="about-features list-unstyled font-dmsans fw-medium">
+              <li data-aos="fade-up" data-aos-delay="200">
+                <img src="./images/Icon.webp" alt="" width="40" height="40">
+                <span>Over two decades of educational experience.</span>
+              </li>
+              <li data-aos="fade-up" data-aos-delay="250">
+                <img src="./images/Icon.webp" alt="" width="40" height="40">
+                <span>Focus on academics and overall development.</span>
+              </li>
+              <li data-aos="fade-up" data-aos-delay="300">
+                <img src="./images/Icon.webp" alt="" width="40" height="40">
+                <span>Flexible day and boarding options.</span>
+              </li>
+              <li data-aos="fade-up" data-aos-delay="350">
+                <img src="./images/Icon.webp" alt="" width="40" height="40">
+                <span>Opportunities in sports and creative activities.</span>
+              </li>
+            </ul>
+
+            <div data-aos="fade-up" data-aos-delay="400">
+              <a href="#enquiry"
+                class="btn-enquire d-inline-flex align-items-center justify-content-center font-dmsans fw-semibold text-decoration-none">
+                Enquire About Admissions
+              </a>
+            </div>
+          </div>
+
+          <!-- Right image (single) -->
+          <div class="col-lg-6">
+            <div class="about-image text-center text-lg-end" data-aos="fade-left" data-aos-delay="150">
+              <img src="./images/PhotoCollage.webp" class="img-fluid" width="708" height="630" loading="lazy"
+                alt="Students of The Aryan School studying and playing hockey, since 2001">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section class="options position-relative overflow-hidden text-white">
+
+      <!-- Background images: pehli default hai, baaki cards ke order me -->
+      <div class="options-bgs" aria-hidden="true">
+        <img class="options-bg is-visible" src="./images/Bg.webp" alt="">
+        <img class="options-bg" src="./images/BgPhoto5.webp" alt="">
+        <img class="options-bg" src="./images/BgPhoto6.webp" alt="">
+        <img class="options-bg" src="./images/BgPhoto7.webp" alt="">
+        <img class="options-bg" src="./images/BgPhoto8.webp" alt="">
+      </div>
+
+      <div class="container hero-container position-relative">
+        <h2 class="options-title text-center font-manrope fw-bold" data-aos="fade-up">
+          Learning Options for Every Need
+        </h2>
+
+        <div class="row options-row">
+
+          <div class="col-12 col-sm-6 col-xl-3" data-aos="fade-up" data-aos-delay="100">
+            <a href="#enquiry"
+              class="option-card option-card--residential d-block position-relative overflow-hidden text-white text-decoration-none">
+              <img class="option-card-img" src="./images/Photo13.webp"
+                alt="Students in the residential boarding dormitory">
+              <div class="option-card-head">
+                <h3 class="option-card-title m-0 font-manrope fw-bold">Residential Boarding</h3>
+                <span class="option-card-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+              </div>
+              <p class="option-card-text m-0 font-dmsans">Full-time residential life on campus with round-the-clock care
+                and guidance.</p>
+            </a>
+          </div>
+
+          <div class="col-12 col-sm-6 col-xl-3" data-aos="fade-up" data-aos-delay="200">
+            <a href="#enquiry"
+              class="option-card option-card--weekly d-block position-relative overflow-hidden text-white text-decoration-none">
+              <img class="option-card-img" src="./images/Photo14.webp"
+                alt="Two students reading together in a boarding room">
+              <div class="option-card-head">
+                <h3 class="option-card-title m-0 font-manrope fw-bold">Weekly Boarding</h3>
+                <span class="option-card-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+              </div>
+              <p class="option-card-text m-0 font-dmsans">Students stay on campus from Monday to Friday and return home
+                for the weekend.</p>
+            </a>
+          </div>
+
+          <div class="col-12 col-sm-6 col-xl-3" data-aos="fade-up" data-aos-delay="300">
+            <a href="#enquiry"
+              class="option-card option-card--day-boarding d-block position-relative overflow-hidden text-white text-decoration-none">
+              <img class="option-card-img" src="./images/Photo15.webp" alt="Students holding badminton rackets">
+              <div class="option-card-head">
+                <h3 class="option-card-title m-0 font-manrope fw-bold">Day Boarding</h3>
+                <span class="option-card-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+              </div>
+              <p class="option-card-text m-0 font-dmsans">Extended school hours with supervised study and activities,
+                with students heading home in the evening.</p>
+            </a>
+          </div>
+
+          <div class="col-12 col-sm-6 col-xl-3" data-aos="fade-up" data-aos-delay="400">
+            <a href="#enquiry"
+              class="option-card option-card--day-school d-block position-relative overflow-hidden text-white text-decoration-none">
+              <img class="option-card-img" src="./images/Photo16.webp" alt="Students writing in a classroom">
+              <div class="option-card-head">
+                <h3 class="option-card-title m-0 font-manrope fw-bold">Day School</h3>
+                <span class="option-card-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></span>
+              </div>
+              <p class="option-card-text m-0 font-dmsans">Classes and activities through the school day, with students
+                heading home every evening.</p>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section class="academics position-relative overflow-hidden">
+
+      <!-- Sun cutout -->
+      <img src="./images/SunDecor.webp" class="academics-sun position-absolute" alt="" aria-hidden="true">
+
+      <div class="container position-relative">
+
+        <!-- Heading -->
+        <div class="row align-items-center gy-3 academics-head">
+          <div class="col-lg-7">
+            <span class="academics-eyebrow d-flex align-items-center text-uppercase fw-semibold font-manrope"
+              data-aos="fade-right">Academics and Activities</span>
+
+            <h2 class="academics-title m-0 font-manrope" data-aos="fade-up" data-aos-delay="100">
+              <span class="d-block academics-title-light">Learning Beyond</span>
+              <span class="d-block academics-title-bold fw-bold">Textbooks</span>
+            </h2>
+          </div>
+
+          <div class="col-lg-5">
+            <p class="academics-text ms-lg-auto mb-0 font-dmsans" data-aos="fade-left" data-aos-delay="150">
+              The ICSE and ISC curriculum is supported by modern learning spaces and practical experiences.
+            </p>
+          </div>
+        </div>
+
+        <!-- Grid -->
+        <div class="academics-grid">
+
+          <div class="academics-col">
+            <div data-aos="zoom-in-up" data-aos-delay="0">
+              <article class="academic-card position-relative overflow-hidden text-white" style="--h: 394">
+                <img src="./images/SmartClassrooms.webp" alt="Students writing in a classroom" loading="lazy">
+                <h3 class="academic-card-title position-absolute m-0 font-manrope fw-bold">Smart Classrooms</h3>
+              </article>
+            </div>
+            <div data-aos="zoom-in-up" data-aos-delay="100">
+              <article class="academic-card position-relative overflow-hidden text-white" style="--h: 215">
+                <img src="./images/Music.webp" alt="Students practising music" loading="lazy">
+                <h3 class="academic-card-title position-absolute m-0 font-manrope fw-bold">Music</h3>
+              </article>
+            </div>
+          </div>
+
+          <div class="academics-col">
+            <div data-aos="zoom-in-up" data-aos-delay="150">
+              <article class="academic-card position-relative overflow-hidden text-white" style="--h: 364">
+                <img src="./images/ScienceLabs.webp" alt="Students in a science lab" loading="lazy">
+                <h3 class="academic-card-title position-absolute m-0 font-manrope fw-bold">Science Labs</h3>
+              </article>
+            </div>
+            <div data-aos="zoom-in-up" data-aos-delay="250">
+              <article class="academic-card position-relative overflow-hidden text-white" style="--h: 245">
+                <img src="./images/Hockey.webp" alt="Students playing hockey" loading="lazy">
+                <h3 class="academic-card-title position-absolute m-0 font-manrope fw-bold">Hockey</h3>
+              </article>
+            </div>
+          </div>
+
+          <div class="academics-col">
+            <div data-aos="zoom-in-up" data-aos-delay="300">
+              <article class="academic-card position-relative overflow-hidden text-white" style="--h: 324">
+                <img src="./images/Basketball.webp" alt="Students playing basketball" loading="lazy">
+                <h3 class="academic-card-title position-absolute m-0 font-manrope fw-bold">Basketball</h3>
+              </article>
+            </div>
+            <div data-aos="zoom-in-up" data-aos-delay="400">
+              <article class="academic-card position-relative overflow-hidden text-white" style="--h: 285">
+                <img src="./images/Shooting.webp" alt="Student at shooting practice" loading="lazy">
+                <h3 class="academic-card-title position-absolute m-0 font-manrope fw-bold">Shooting</h3>
+              </article>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="text-center academics-action" data-aos="fade-up">
+          <a href="#enquiry"
+            class="btn-explore d-inline-flex align-items-center justify-content-center font-dmsans fw-semibold text-decoration-none">
+            Explore Academics and Activities
+          </a>
+        </div>
+
+      </div>
+    </section>
+    <section class="boarding position-relative overflow-hidden">
+      <div class="container">
+
+        <!-- Heading -->
+        <div class="row align-items-center gy-3 boarding-head">
+          <div class="col-lg-7">
+            <span class="boarding-eyebrow d-flex align-items-center text-uppercase fw-semibold font-manrope"
+              data-aos="fade-right">Boarding Life</span>
+
+            <h2 class="boarding-title m-0 font-manrope" data-aos="fade-up" data-aos-delay="100">
+              <span class="d-block boarding-title-light">A Comfortable Place to</span>
+              <span class="d-block boarding-title-bold fw-bold">Learn and Live</span>
+            </h2>
+          </div>
+
+          <div class="col-lg-5">
+            <p class="boarding-text ms-lg-auto mb-0 font-dmsans" data-aos="fade-left" data-aos-delay="150">
+              The Aryan School provides a supportive boarding environment with separate residential wings for boys and
+              girls.
+            </p>
+          </div>
+        </div>
+
+        <div class="boarding-grid">
+
+          <!-- Image 1 (badi) -->
+          <div class="boarding-photo boarding-photo-main position-relative" data-aos="fade-up">
+            <img src="./images/Dormitory.webp" alt="Student sitting on a bed in the boarding dormitory">
+            <span class="boarding-badge position-absolute d-flex align-items-center font-manrope fw-medium">
+              Separate wings for boys and girls
+            </span>
+          </div>
+
+          <!-- Image 2 aur 3 -->
+          <div class="boarding-stack">
+            <div class="boarding-photo" data-aos="fade-up" data-aos-delay="100">
+              <img src="./images/EveningCards.webp" alt="Students playing a board game in their room" loading="lazy">
+            </div>
+            <div class="boarding-photo" data-aos="fade-up" data-aos-delay="200">
+              <img src="./images/Reading.webp" alt="Students reading a book together" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Right side cards -->
+          <div class="boarding-info d-flex flex-column">
+            <ul class="boarding-list list-unstyled m-0">
+              <li>
+                <a href="#enquiry" class="boarding-item d-flex align-items-center text-decoration-none text-black"
+                  data-aos="fade-left" data-aos-delay="100">
+                  <span class="boarding-icon d-flex align-items-center justify-content-center rounded-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" fill="none">
+                      <path
+                        d="M2.1665 21.6666V12.9999C2.1665 12.4253 2.39478 11.8742 2.80111 11.4679C3.20743 11.0615 3.75853 10.8333 4.33317 10.8333H21.6665C22.2411 10.8333 22.7922 11.0615 23.1986 11.4679C23.6049 11.8742 23.8332 12.4253 23.8332 12.9999V21.6666"
+                        stroke-width="2.16667" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
+                      <path
+                        d="M4.3335 10.8333V6.49992C4.3335 5.92528 4.56177 5.37418 4.9681 4.96785C5.37443 4.56153 5.92553 4.33325 6.50016 4.33325H19.5002C20.0748 4.33325 20.6259 4.56153 21.0322 4.96785C21.4386 5.37418 21.6668 5.92528 21.6668 6.49992V10.8333"
+                        stroke-width="2.16667" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
+                      <path d="M13 4.33325V10.8333" stroke-width="2.16667" stroke-linecap="round"
+                        stroke-linejoin="round" stroke="white" />
+                      <path d="M2.1665 19.5H23.8332" stroke-width="2.16667" stroke-linecap="round"
+                        stroke-linejoin="round" stroke="white" />
+                    </svg>
+                  </span>
+                  <p class="m-0 font-manrope"><strong>Dormitories</strong> with 4–8 students</p>
+                </a>
+              </li>
+              <li>
+                <a href="#enquiry" class="boarding-item d-flex align-items-center text-decoration-none text-black"
+                  data-aos="fade-left" data-aos-delay="200">
+                  <span class="boarding-icon d-flex align-items-center justify-content-center rounded-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" fill="none">
+                      <path
+                        d="M17.3332 22.75V20.5833C17.3332 19.4341 16.8766 18.3319 16.064 17.5192C15.2513 16.7065 14.1491 16.25 12.9998 16.25H6.49984C5.35057 16.25 4.24837 16.7065 3.43571 17.5192C2.62305 18.3319 2.1665 19.4341 2.1665 20.5833V22.75"
+                        stroke-width="2.16667" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
+                      <path
+                        d="M14.0832 7.58333C14.0832 9.97657 12.1431 11.9167 9.74984 11.9167C7.3566 11.9167 5.4165 9.97657 5.4165 7.58333C5.4165 5.1901 7.3566 3.25 9.74984 3.25C12.1431 3.25 14.0832 5.1901 14.0832 7.58333Z"
+                        stroke-width="2.16667" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
+                      <path
+                        d="M23.8335 22.7498V20.5831C23.8328 19.623 23.5132 18.6903 22.925 17.9315C22.3367 17.1726 21.5131 16.6307 20.5835 16.3906"
+                        stroke-width="2.16667" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
+                      <path
+                        d="M17.3335 3.39062C18.2656 3.62928 19.0918 4.17138 19.6818 4.93146C20.2718 5.69154 20.592 6.62636 20.592 7.58854C20.592 8.55073 20.2718 9.48555 19.6818 10.2456C19.0918 11.0057 18.2656 11.5478 17.3335 11.7865"
+                        stroke-width="2.16667" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
+                    </svg>
+                  </span>
+                  <p class="m-0 font-manrope"><strong>House parents</strong> and wardens</p>
+                </a>
+              </li>
+              <li>
+                <a href="#enquiry" class="boarding-item d-flex align-items-center text-decoration-none text-black"
+                  data-aos="fade-left" data-aos-delay="300">
+                  <span class="boarding-icon d-flex align-items-center justify-content-center rounded-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" fill="none">
+                      <path
+                        d="M2.1665 3.25H8.6665C9.81578 3.25 10.918 3.70655 11.7306 4.5192C12.5433 5.33186 12.9998 6.43406 12.9998 7.58333V22.75C12.9998 21.888 12.6574 21.0614 12.0479 20.4519C11.4384 19.8424 10.6118 19.5 9.74984 19.5H2.1665V3.25Z"
+                        stroke-width="2.16667" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
+                      <path
+                        d="M23.8333 3.25H17.3333C16.1841 3.25 15.0819 3.70655 14.2692 4.5192C13.4565 5.33186 13 6.43406 13 7.58333V22.75C13 21.888 13.3424 21.0614 13.9519 20.4519C14.5614 19.8424 15.388 19.5 16.25 19.5H23.8333V3.25Z"
+                        stroke-width="2.16667" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
+                    </svg>
+                  </span>
+                  <p class="m-0 font-manrope"><strong>Supervised study halls</strong> and common rooms</p>
+                </a>
+              </li>
+              <li>
+                <a href="#enquiry" class="boarding-item d-flex align-items-center text-decoration-none text-black"
+                  data-aos="fade-left" data-aos-delay="400">
+                  <span class="boarding-icon d-flex align-items-center justify-content-center rounded-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 26 26" fill="none">
+                      <path
+                        d="M20.5832 15.1667C22.1973 13.585 23.8332 11.6892 23.8332 9.20833C23.8332 7.62809 23.2054 6.11256 22.088 4.99516C20.9706 3.87775 19.4551 3.25 17.8748 3.25C15.9682 3.25 14.6248 3.79167 12.9998 5.41667C11.3748 3.79167 10.0315 3.25 8.12484 3.25C6.54459 3.25 5.02906 3.87775 3.91166 4.99516C2.79426 6.11256 2.1665 7.62809 2.1665 9.20833C2.1665 11.7 3.7915 13.5958 5.4165 15.1667L12.9998 22.75L20.5832 15.1667Z"
+                        stroke-width="2.16667" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
+                      <path
+                        d="M3.48828 13.0002H10.2916L10.8333 11.9168L12.9999 16.7918L15.1666 9.2085L16.7916 13.0002H22.5008"
+                        stroke-width="2.16667" stroke-linecap="round" stroke-linejoin="round" stroke="white" />
+                    </svg>
+                  </span>
+                  <p class="m-0 font-manrope"><strong>Infirmary</strong> with nursing support and visiting doctors</p>
+                </a>
+              </li>
+            </ul>
+
+            <div class="boarding-action mt-auto" data-aos="fade-up">
+              <a href="#enquiry"
+                class="btn-boarding d-inline-flex align-items-center justify-content-center font-dmsans fw-semibold text-decoration-none">
+                Explore Boarding Life
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section class="admission d-flex align-items-center position-relative overflow-hidden">
+      <div class="container">
+        <div class="admission-card" data-aos="fade-up">
+          <div class="row g-0">
+
+            <!-- Left content -->
+            <div class="col-lg-6 d-flex align-items-center">
+              <div class="admission-content">
+                <span class="admission-eyebrow d-flex align-items-center text-uppercase fw-semibold font-manrope"
+                  data-aos="fade-right" data-aos-delay="100">Admissions and Contact</span>
+
+                <h2 class="admission-title font-manrope" data-aos="fade-up" data-aos-delay="150">
+                  <span class="d-block admission-title-light">Begin Your Child’s</span>
+                  <span class="d-block admission-title-bold fw-bold">Learning Journey</span>
+                </h2>
+
+                <p class="admission-text font-dmsans" data-aos="fade-up" data-aos-delay="200">
+                  Connect with the admissions team to understand the admission requirements and schooling options.
+                </p>
+
+                <div class="admission-actions d-flex flex-wrap font-dmsans" data-aos="fade-up" data-aos-delay="250">
+                  <a href="#enquiry" class="btn-admission btn-admission-red">Enquire About Admissions</a>
+                  <a href="" class="btn-admission btn-admission-outline">
+                    <i class="bi bi-download" aria-hidden="true"></i> Download Admission Form
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right image -->
+            <div class="col-lg-6">
+              <div class="admission-media position-relative">
+                <img src="./images/CampusPhoto.webp" class="admission-photo" alt="The Aryan School campus, Dehradun"
+                  loading="lazy">
+
+                <span class="admission-badge position-absolute d-flex align-items-center font-manrope fw-semibold"
+                  data-aos="fade-down" data-aos-delay="200">The Aryan School, Dehradun</span>
+
+                <div class="admission-process position-absolute text-white" data-aos="fade-up" data-aos-delay="300">
+                  <h3 class="font-manrope fw-bold">Admission Process</h3>
+                  <ol class="list-unstyled m-0 font-dmsans">
+                    <li class="d-flex align-items-center">
+                      <span
+                        class="admission-step d-flex align-items-center justify-content-center rounded-circle fw-bold">1</span>
+                      <span>Enquire and schedule a school visit</span>
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <span
+                        class="admission-step d-flex align-items-center justify-content-center rounded-circle fw-bold">2</span>
+                      <span>Submit the application and required documents</span>
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <span
+                        class="admission-step d-flex align-items-center justify-content-center rounded-circle fw-bold">3</span>
+                      <span>Complete the assessment and interaction</span>
+                    </li>
+                    <li class="d-flex align-items-center">
+                      <span
+                        class="admission-step d-flex align-items-center justify-content-center rounded-circle fw-bold">4</span>
+                      <span>Connect with the admissions team</span>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer overflow-hidden">
+    <div class="container">
+      <div class="row gy-5 justify-content-between">
+
+        <!-- Left -->
+        <div class="col-lg-5" data-aos="fade-up">
+          <a href="#" class="footer-logo d-inline-block">
+            <img src="./images/Logo.webp" alt="The Aryan School">
+          </a>
+
+          <p class="footer-text font-dmsans">
+            A co-educational CISCE-affiliated school in Dehradun, offering ICSE and ISC education.
+          </p>
+
+          <a href="#enquiry"
+            class="btn-footer d-inline-flex align-items-center justify-content-center font-dmsans fw-semibold text-decoration-none">
+            Enquire About Admissions
+          </a>
+        </div>
+
+        <!-- Right: contact -->
+        <div class="col-lg-6 col-xl-5 footer-contact-col" data-aos="fade-up" data-aos-delay="150">
+          <h2 class="footer-title font-manrope">
+            Connect With <strong>The Aryan School</strong>
+          </h2>
+
+          <address class="m-0">
+            <ul class="footer-contact list-unstyled m-0 font-dmsans">
+              <li class="d-flex align-items-start">
+                <span class="footer-icon d-flex align-items-center justify-content-center rounded-circle">
+                  <i class="bi bi-geo-alt" aria-hidden="true"></i>
+                </span>
+                <div>
+                  <span class="footer-label d-block text-uppercase">Address</span>
+                  <a href="https://www.google.com/maps/search/?api=1&query=The+Aryan+School+Malsi+Dehradun"
+                    target="_blank" rel="noopener">Malsi-Greens, Mussoorie Road, Dehradun – 248001, Uttarakhand</a>
+                </div>
+              </li>
+              <li class="d-flex align-items-start">
+                <span class="footer-icon d-flex align-items-center justify-content-center rounded-circle">
+                  <i class="bi bi-telephone" aria-hidden="true"></i>
+                </span>
+                <div>
+                  <span class="footer-label d-block text-uppercase">Phone</span>
+                  <a href="tel:+918439311942" class="d-block">+91 8439311942</a>
+                  <a href="tel:+911352733657" class="d-block">+91 135-2733657</a>
+                </div>
+              </li>
+              <li class="d-flex align-items-start">
+                <span class="footer-icon d-flex align-items-center justify-content-center rounded-circle">
+                  <i class="bi bi-envelope" aria-hidden="true"></i>
+                </span>
+                <div>
+                  <span class="footer-label d-block text-uppercase">Email</span>
+                  <a href="mailto:aryan@thearyanschool.com">aryan@thearyanschool.com</a>
+                </div>
+              </li>
+            </ul>
+          </address>
+        </div>
+
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between gap-2 font-dmsans">
+        <p class="m-0">© 2026 The Aryan School. All rights reserved.</p>
+        <p class="m-0">Designed And Developed By Mediagarh</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="./js/script.js"></script>
+</body>
+
+</html>
