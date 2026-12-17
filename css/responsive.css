@@ -484,23 +484,6 @@
         padding: 48px 0;
     }
 
-    .options-title {
-        font-size: clamp(24px, 7.5vw, 30px);
-        margin-bottom: 28px;
-    }
-
-    .options-row {
-        --bs-gutter-y: 16px;
-    }
-
-    .option-card {
-        height: 360px;
-    }
-
-    .option-card-title {
-        font-size: 22px;
-    }
-
     .academics {
         padding: 48px 0;
     }
@@ -652,6 +635,102 @@
 
     .enquiry-card {
         padding-inline: 24px;
+    }
+
+    .options {
+        padding: 40px 0;
+        background: linear-gradient(180deg, #4f9dff 0%, #2a7af0 55%, #1d66db 100%);
+    }
+
+    /* Mobile par background photos/tint ki zarurat nahi */
+    .options-bgs {
+        display: none;
+    }
+
+    .options-title {
+        font-size: clamp(24px, 7.5vw, 30px);
+        margin-bottom: 24px;
+    }
+
+    .options-row {
+        --bs-gutter-y: 16px;
+    }
+
+    /* Card: photo + title + text hamesha visible, content neeche */
+    .option-card {
+        display: flex !important;
+        /* Bootstrap d-block override */
+        flex-direction: column;
+        justify-content: flex-end;
+        gap: 8px;
+        height: auto;
+        aspect-ratio: 1/1;
+        min-height: 280px;
+        padding: 20px 18px;
+        border-radius: 14px;
+        background-color: transparent !important;
+        box-shadow: 0 10px 24px rgba(10, 42, 107, .25);
+    }
+
+    /* Photo hamesha dikhe (has-active / tap state ignore) */
+    .options .option-card-img,
+    .options.has-active .option-card-img {
+        opacity: 1 !important;
+    }
+
+    /* Neeche se dark navy gradient taaki title + text padh sakein */
+    .options .option-card::before,
+    .options.has-active .option-card::before {
+        opacity: 1 !important;
+        background: linear-gradient(to top,
+                rgba(12, 28, 68, .92) 0%,
+                rgba(12, 28, 68, .60) 40%,
+                rgba(12, 28, 68, 0) 72%);
+    }
+
+    .options .option-card::after {
+        opacity: 0 !important;
+    }
+
+    /* Title aur text normal flow me (absolute hata diya) */
+    .option-card-head,
+    .option-card.is-active .option-card-head {
+        position: relative;
+        top: auto;
+        left: auto;
+        right: auto;
+        transform: none;
+    }
+
+    .option-card-title,
+    .option-card.is-active .option-card-title {
+        padding-right: 0;
+        font-size: 24px;
+        line-height: 1.15;
+    }
+
+    .option-card-arrow {
+        display: none;
+    }
+
+    .option-card-text,
+    .option-card.is-active .option-card-text {
+        position: relative;
+        left: auto;
+        right: auto;
+        bottom: auto;
+        opacity: 1;
+        transform: none;
+        font-size: 14px;
+        line-height: 1.45;
+        color: rgba(255, 255, 255, .9);
+    }
+
+    /* Hover/tap par colour change mat karo (Day Boarding ka dark text bhi) */
+    .options .options-row>div:nth-child(n) .option-card,
+    .options .options-row>div:nth-child(n) .option-card:hover {
+        color: var(--color-white) !important;
+        background-color: transparent !important;
     }
 }
 
