@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Aryan School, Dehradun | ICSE &amp; ISC Boarding School</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Manrope:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" href="../images/Logo.webp" />
+    <link href="css/style.css" rel="stylesheet" />
+    <link href="css/animation.css" rel="stylesheet" />
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NT54ZH5J"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+    </script>
+  </head>
+  <body>
+    <section class="hero">
+      <header class="topbar">
+        <a href="#" class="logo"><img src="images/logo.webp" alt="The Aryan School" /></a>
+        <button type="button" class="apply-btn" data-enquire><span>Apply Now</span></button>
+      </header>
+
+      <div class="stage">
+        <div class="caption">
+          <span class="badge-pill">ICSE &amp; ISC Curriculum</span>
+          <h1>
+            <span class="word-top">EMPOWERING</span><span class="word-box"><span class="word-bottom">MINDS</span></span>
+          </h1>
+        </div>
+
+        <!-- data-top / data-bottom = us slide ka heading text -->
+        <div class="slider">
+          <div class="slide active" data-top="EMPOWERING" data-bottom="MINDS">
+            <img src="images/hero-img-1.webp" alt="Students outside The Aryan School" />
+          </div>
+          <div class="slide" data-top="EMPOWERING" data-bottom="CHARACTER">
+            <img src="images/hero-img-2.webp" alt="Science lab at The Aryan School" />
+          </div>
+          <div class="slide" data-top="EMPOWERING" data-bottom="FUTURES">
+            <img src="images/hero-img-3.webp" alt="Campus life at The Aryan School" />
+          </div>
+        </div>
+      </div>
+
+      <div class="dots"></div>
+
+      <div class="about">
+        <span class="about-line"></span>
+        <p>
+          Founded in 2001, The Aryan School, Dehradun, nurtures confident and responsible individuals through academics,
+          discipline and character development. As one of the boarding schools in Dehradun, it provides a supportive
+          environment where students build independence and discover their potential beyond the classroom.
+        </p>
+      </div>
+    </section>
+
+    <!-- Desktop/tablet: right drawer | Mobile: hero ke baad normal form -->
+    <aside class="enquiry" id="enquiry">
+      <div class="side-tabs">
+        <button type="button" class="tab-enquiry" data-enquire aria-controls="enquiry">Admission Enquiry</button>
+        <a
+          class="tab-whatsapp"
+          href="https://wa.me/918439311942?text=Hi%2C%20I%27m%20interested%20in%20The%20Aryan%20School%20boarding%20admissions.%20Please%20connect%20me%20with%20a%20counsellor%20for%20fees%20%26%20admission%20details."
+          target="_blank"
+          rel="noopener"
+          aria-label="Chat on WhatsApp"
+          ><i class="bi bi-whatsapp"></i
+        ></a>
+        <a class="tab-call" href="tel:+918439311942" aria-label="Call Us"><i class="bi bi-telephone"></i></a>
+        <a
+          class="m-whatsapp"
+          href="https://wa.me/918439311942?text=Hi%2C%20I%27m%20interested%20in%20The%20Aryan%20School%20boarding%20admissions.%20Please%20connect%20me%20with%20a%20counsellor%20for%20fees%20%26%20admission%20details."
+          target="_blank"
+          rel="noopener"
+          aria-label="Chat on WhatsApp"
+          ><i class="bi bi-whatsapp"></i
+        ></a>
+        <a class="m-call" href="tel:+918439311942" aria-label="Call Us"><i class="bi bi-telephone"></i></a>
+      </div>
+
+      <div class="panel">
+        <button type="button" class="btn-close close-form" aria-label="Close form"></button>
+        <h2>Admission Enquiry</h2>
+        <form id="enquiryForm" novalidate>
+          <input class="form-control" name="name" placeholder="Name" aria-label="Name" required minlength="3" />
+          <input
+            class="form-control"
+            type="email"
+            name="email"
+            placeholder="Email Address"
+            aria-label="Email Address"
+            required
+          />
+          <input
+            class="form-control"
+            type="tel"
+            name="phone"
+            placeholder="Mobile Number"
+            aria-label="Mobile Number"
+            inputmode="numeric"
+            autocomplete="tel"
+            pattern="[6-9][0-9]{9}"
+            maxlength="10"
+            required
+          />
+          <select class="form-select" name="grade" aria-label="Class" required>
+            <option value="">Select Class</option>
+            <option>IV</option>
+            <option>V</option>
+            <option>VI</option>
+            <option>VII</option>
+            <option>VIII</option>
+            <option>IX</option>
+            <option>XI</option>
+          </select>
+          <input class="form-control" name="state" placeholder="State" aria-label="State" required minlength="2" />
+          <input class="form-control" name="city" placeholder="City" aria-label="City" required minlength="2" />
+          <button type="submit" class="submit-btn">Submit Enquiry</button>
+          <p class="form-msg" role="status"></p>
+        </form>
+      </div>
+    </aside>
+    <!-- ===== Stats ===== -->
+    <section class="stats">
+      <ul>
+        <li><strong>25+</strong><span>Years of Experience</span></li>
+        <li><strong>12</strong><span>Playing Fields</span></li>
+        <li><strong>9:1</strong><span>Student–Teacher Ratio</span></li>
+        <li><strong>24/7</strong><span>Medical Care and Security</span></li>
+      </ul>
+    </section>
+
+    <!-- ===== Boarding Life ===== -->
+    <section class="boarding">
+      <div class="boarding-wrap">
+        <span class="kicker">ABOUT BOARDING LIFE</span>
+        <h2>Growing Beyond the Classroom</h2>
+        <p class="intro">
+          Boarding at The Aryan School offers more than accommodation. It helps students build friendships, discover
+          interests and develop independence in a supportive environment. With separate boarding houses, shared
+          dormitories and house-parent guidance, students experience a balanced residential life.
+        </p>
+
+        <div class="b-grid">
+          <article class="b-card">
+            <div class="b-inner">
+              <div class="b-img"><img src="images/about-img-1.webp" alt="Students outside the school building" /></div>
+              <div class="b-body">
+                <h3>Separate Boarding Houses</h3>
+                <p>Separate boarding houses for boys and girls.</p>
+                <a href="#" data-arrow aria-label="Separate Boarding Houses"><i class="bi bi-arrow-up-right"></i></a>
+              </div>
+            </div>
+          </article>
+          <article class="b-card">
+            <div class="b-inner">
+              <div class="b-img"><img src="images/about-img-2.webp" alt="Students reading in a dormitory" /></div>
+              <div class="b-body">
+                <h3>Shared Dormitories</h3>
+                <p>Shared dormitories accommodating 4–8 students.</p>
+                <a href="#" data-arrow aria-label="Shared Dormitories"><i class="bi bi-arrow-up-right"></i></a>
+              </div>
+            </div>
+          </article>
+          <article class="b-card">
+            <div class="b-inner">
+              <div class="b-img"><img src="images/about-img-3.webp" alt="Young boarders in their room" /></div>
+              <div class="b-body">
+                <h3>House Parents</h3>
+                <p>House parents and wardens for guidance.</p>
+                <a href="#" data-arrow aria-label="House Parents"><i class="bi bi-arrow-up-right"></i></a>
+              </div>
+            </div>
+          </article>
+          <article class="b-card">
+            <div class="b-inner">
+              <div class="b-img"><img src="images/about-img-4.webp" alt="Students reading in a common area" /></div>
+              <div class="b-body">
+                <h3>Common Areas</h3>
+                <p>Common spaces for study and recreation.</p>
+                <a href="#" data-arrow aria-label="Common Areas"><i class="bi bi-arrow-up-right"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ===== Boarding Options ===== -->
+    <section class="options">
+      <div class="opt-wrap">
+        <div class="opt-left">
+          <div class="opt-sticky">
+            <span class="eyebrow">BOARDING OPTIONS</span>
+            <h2>Two Ways to Experience Boarding Life</h2>
+            <p>The Aryan School offers flexible boarding options to suit different family needs.</p>
+            <button type="button" class="opt-btn" data-enquire>Enquire Now</button>
+          </div>
+        </div>
+
+        <div class="opt-list">
+          <article class="opt-card">
+            <img src="images/option-img-1.webp" alt="Students playing basketball" />
+            <div class="opt-text">
+              <span class="tag">OPTION 01</span>
+              <h3>Weekly Boarding</h3>
+              <p>
+                The best of school life. Time for home, too.<br />Students stay at school during weekdays and return
+                home on weekends, with structured routines, academic support and residential care.
+              </p>
+              <ol>
+                <li>A supervised daily routine.</li>
+                <li>Access to academic support and school activities.</li>
+                <li>Residential care and guidance from house parents.</li>
+              </ol>
+            </div>
+          </article>
+          <article class="opt-card reverse">
+            <img src="images/option-img-2.webp" alt="Students in the dining hall" />
+            <div class="opt-text">
+              <span class="tag">OPTION 02</span>
+              <h3>Full Residential Boarding</h3>
+              <p>
+                A complete residential experience.<br />Students stay on campus throughout the academic term, with
+                opportunities for learning, recreation and personal development.
+              </p>
+              <ol>
+                <li>Regular academic guidance and supervised study.</li>
+                <li>Access to residential facilities and dining.</li>
+                <li>Support from house parents and wardens.</li>
+              </ol>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Wellbeing ===== -->
+    <section class="care">
+      <div class="care-wrap">
+        <div class="care-head">
+          <div>
+            <span class="eyebrow">BOARDING FACILITIES &amp; STUDENT CARE</span>
+            <h2>Your Child’s Wellbeing Comes First</h2>
+          </div>
+          <p>
+            Choosing among boarding schools in Dehradun means finding an environment where your child feels safe and
+            supported. At The Aryan School, residential supervision and healthcare arrangements support students
+            throughout their stay.
+          </p>
+        </div>
+
+        <div class="care-grid">
+          <article class="care-card" tabindex="0">
+            <img src="images/facilities-img-1.webp" alt="Boys in their dormitory" />
+            <span class="num">01</span>
+            <div class="care-panel">
+              <h3>Residential Care</h3>
+              <div class="care-desc">
+                <div>
+                  <p>
+                    Separate boarding houses for boys and girls, with house parents and wardens for guidance and
+                    supervision.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="care-card" tabindex="0">
+            <img src="images/facilities-img-2.webp" alt="Students in the science lab" />
+            <span class="num">02</span>
+            <div class="care-panel">
+              <h3>Healthcare</h3>
+              <div class="care-desc">
+                <div>
+                  <p>
+                    On-campus medical infirmary, nursing support and access to visiting medical professionals. Parents
+                    are informed in case of a medical emergency.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="care-card" tabindex="0">
+            <img src="images/facilities-img-3.webp" alt="Boarders having a meal" />
+            <span class="num">03</span>
+            <div class="care-panel">
+              <h3>Food and Dining</h3>
+              <div class="care-desc">
+                <div><p>Meals are served in the school dining hall, where boarders sit and eat together.</p></div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- ===== Academic Support ===== -->
+    <section class="academic">
+      <div class="ac-wrap">
+        <div class="ac-top">
+          <div class="ac-text">
+            <span class="eyebrow">ACADEMIC SUPPORT</span>
+            <h2>Learning Doesn’t End When Classes Do</h2>
+            <p>
+              Students benefit from learning spaces that encourage exploration, independent study and practical
+              understanding.
+            </p>
+            <button type="button" class="opt-btn" data-enquire>Enquire Now</button>
+          </div>
+          <figure>
+            <img src="images/acaden-mic-img-1.webp" alt="Students in a study hall" />
+            <figcaption>Study Halls</figcaption>
+          </figure>
+          <figure>
+            <img src="images/acaden-mic-img-2.webp" alt="Students in a science laboratory" />
+            <figcaption>Science Laboratories</figcaption>
+          </figure>
+        </div>
+        <div class="ac-grid">
+          <article class="ac-card">
+            <img src="images/learning-icon-1.gif" alt="" /><span>01</span>
+            <h3>Smart Classrooms</h3>
+          </article>
+          <article class="ac-card">
+            <img src="images/learning-icon-2.gif" alt="" /><span>02</span>
+            <h3>Science &amp; Computer Laboratories</h3>
+          </article>
+          <article class="ac-card">
+            <img src="images/learning-icon-3.gif" alt="" /><span>03</span>
+            <h3>Library</h3>
+          </article>
+          <article class="ac-card">
+            <img src="images/learning-icon-4.gif" alt="" /><span>04</span>
+            <h3>Dedicated Study Halls</h3>
+          </article>
+          <article class="ac-card">
+            <img src="images/learning-icon-5.gif" alt="" /><span>05</span>
+            <h3>Supervised Academic Preparation</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Discover More (marquee) ===== -->
+    <section class="discover">
+      <header>
+        <h2>Discover More. Experience More.</h2>
+        <h3>Everyday Experiences That Shape Growing Minds</h3>
+        <p>Boarding life encourages students to explore interests beyond academics and develop new skills.</p>
+      </header>
+      <div class="marquee" data-dir="1">
+        <div class="track">
+          <article class="m-card quote navy">
+            <p>Music, dance, photography, clay modelling and aero-modelling.</p>
+          </article>
+          <figure class="m-card photo">
+            <img src="images/row-1-img-1.webp" alt="Sports & Physical Activities" draggable="false" />
+            <figcaption>Sports & Physical Activities</figcaption>
+          </figure>
+          <article class="m-card quote blue">
+            <p>Football, cricket, pickleball, basketball, badminton, swimming and shooting.</p>
+          </article>
+          <figure class="m-card photo">
+            <img src="images/row-1-img-2.webp" alt="Creative Pursuits" draggable="false" />
+            <figcaption>Creative Pursuits</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="marquee" data-dir="-1">
+        <div class="track">
+          <article class="m-card quote navy">
+            <p>Everyday opportunities to practise teamwork, build friendships and develop responsibility.</p>
+          </article>
+          <figure class="m-card photo">
+            <img src="images/row-2-img-1.webp" alt="Beyond the Classroom" draggable="false" />
+            <figcaption>Beyond the Classroom</figcaption>
+          </figure>
+          <article class="m-card quote blue">
+            <p>Debate, Model United Nations, nature walks, social service and experiential activities.</p>
+          </article>
+          <figure class="m-card photo">
+            <img src="images/row-2-img-2.webp" alt="Learn. Participate. Grow." draggable="false" />
+            <figcaption>Learn. Participate. Grow.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+    <!-- ===== Life Skills ===== -->
+    <section class="life">
+      <figure class="life-img">
+        <img src="images/growing-section-img.webp" alt="Students with tennis rackets" />
+        <figcaption>Friendship &amp; Teamwork</figcaption>
+      </figure>
+      <div class="life-body">
+        <div class="life-inner">
+          <span class="eyebrow">LIFE SKILLS &amp; INDEPENDENCE</span>
+          <h2>Growing Independent. Becoming Responsible.</h2>
+          <p>
+            From managing daily routines to building friendships, boarding life helps students develop essential life
+            skills.
+          </p>
+          <p>
+            Students learn responsibility, time management, teamwork and respect for others, becoming more confident and
+            independent.
+          </p>
+          <div class="ls-grid">
+            <div class="ls-card">
+              <b>01</b>
+              <div>
+                <h3>Responsibility</h3>
+                <p>Owning daily routines</p>
+              </div>
+            </div>
+            <div class="ls-card">
+              <b>02</b>
+              <div>
+                <h3>Time Management</h3>
+                <p>Balancing study, play and rest</p>
+              </div>
+            </div>
+            <div class="ls-card">
+              <b>03</b>
+              <div>
+                <h3>Teamwork</h3>
+                <p>Learning and living together</p>
+              </div>
+            </div>
+            <div class="ls-card">
+              <b>04</b>
+              <div>
+                <h3>Respect for Others</h3>
+                <p>Kindness in shared spaces</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <section class="voices">
+      <div class="voices-wrap">
+        <span class="eyebrow">TESTIMONIALS</span>
+        <h2>Hear It from Our Aryan Family.</h2>
+        <p class="v-intro">
+          Real experiences. Genuine stories. Discover what parents and students have to say about life at The Aryan
+          School.
+        </p>
+        <div class="v-grid">
+          <div class="vcard">
+            <video
+              src="videos/testimonial-1.mp4"
+              poster="images/video-poster-1.jpg"
+              playsinline
+              preload="metadata"
+            ></video>
+            <button type="button" class="vbtn" aria-label="Play or pause video 1">
+              <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" />
+              </svg>
+              <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="5.5" y="4" width="4.5" height="16" rx="1.2" />
+                <rect x="14" y="4" width="4.5" height="16" rx="1.2" />
+              </svg>
+            </button>
+          </div>
+          <div class="vcard">
+            <video
+              src="videos/testimonial-2.mp4"
+              poster="images/video-poster-2.jpg"
+              playsinline
+              preload="metadata"
+            ></video>
+            <button type="button" class="vbtn" aria-label="Play or pause video 2">
+              <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" />
+              </svg>
+              <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="5.5" y="4" width="4.5" height="16" rx="1.2" />
+                <rect x="14" y="4" width="4.5" height="16" rx="1.2" />
+              </svg>
+            </button>
+          </div>
+          <div class="vcard">
+            <video
+              src="videos/testimonial-3.mp4"
+              poster="images/video-poster-3.jpg"
+              playsinline
+              preload="metadata"
+            ></video>
+            <button type="button" class="vbtn" aria-label="Play or pause video 3">
+              <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" />
+              </svg>
+              <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="5.5" y="4" width="4.5" height="16" rx="1.2" />
+                <rect x="14" y="4" width="4.5" height="16" rx="1.2" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="v-cta"><button type="button" class="opt-btn" data-enquire>Apply Now</button></div>
+      </div>
+    </section>
+    <!-- ===== Admissions ===== -->
+    <section class="admit">
+      <div class="admit-wrap">
+        <span class="admit-kicker">BOARDING ADMISSIONS &amp; CONTACT</span>
+        <h2>Your Child’s Next Chapter Begins Here</h2>
+        <p class="admit-intro">
+          Explore weekly and full residential options at The Aryan School, a co-ed boarding school in Dehradun. Connect
+          with our admissions team to understand the options and admission requirements.
+        </p>
+        <h3>The Admission Journey</h3>
+        <ol class="steps">
+          <li>
+            <b>1</b>
+            <div>
+              <h4>Enquire</h4>
+              <p>Connect with the admissions team.</p>
+            </div>
+          </li>
+          <li>
+            <b>2</b>
+            <div>
+              <h4>Explore</h4>
+              <p>Understand boarding options and facilities.</p>
+            </div>
+          </li>
+          <li>
+            <b>3</b>
+            <div>
+              <h4>Apply</h4>
+              <p>Learn about eligibility and documentation.</p>
+            </div>
+          </li>
+          <li>
+            <b>4</b>
+            <div>
+              <h4>Visit</h4>
+              <p>Schedule a campus visit.</p>
+            </div>
+          </li>
+        </ol>
+        <div class="admit-btns">
+          <button type="button" class="a-btn solid" data-enquire><span>Enquire Now</span></button>
+          <button type="button" class="a-btn ghost" data-enquire>Schedule a Visit</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq">
+      <div class="faq-wrap">
+        <div class="faq-left">
+          <span class="eyebrow">FAQS</span>
+          <h2>Frequently Asked Questions</h2>
+          <p>Answers to the questions parents ask most about boarding life at The Aryan School.</p>
+          <button type="button" class="opt-btn" data-enquire>Enquire Now</button>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item open">
+            <h3>
+              <button type="button" aria-expanded="true">How often can parents speak to their children?<i></i></button>
+            </h3>
+            <div class="faq-a">
+              <div>
+                <p>
+                  The school provides scheduled weekly phone calls for students to stay connected with their families.
+                  Parents can also contact the boarding office for updates or concerns.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3>
+              <button type="button" aria-expanded="false">
+                What happens if my child falls ill or needs medical attention?<i></i>
+              </button>
+            </h3>
+            <div class="faq-a">
+              <div>
+                <p>
+                  The school has an on-campus medical infirmary with nursing support and visiting medical professionals.
+                  Parents are informed in the event of a medical emergency.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3>
+              <button type="button" aria-expanded="false">
+                What kind of food is served, and can dietary preferences be accommodated?<i></i>
+              </button>
+            </h3>
+            <div class="faq-a">
+              <div>
+                <p>
+                  The school serves vegetarian and non-vegetarian meals, with options for different food preferences.
+                  Parents can discuss specific dietary requirements with the school before admission.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3>
+              <button type="button" aria-expanded="false">
+                Will my child receive academic support after regular school hours?<i></i>
+              </button>
+            </h3>
+            <div class="faq-a">
+              <div>
+                <p>
+                  Yes. Boarding students have supervised study sessions and dedicated study spaces to support homework,
+                  revision and independent learning.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <h3>
+              <button type="button" aria-expanded="false">What is included in the boarding fees?<i></i></button>
+            </h3>
+            <div class="faq-a">
+              <div>
+                <p>
+                  The school publishes its fee structure online. Parents can contact the admissions team for the latest
+                  class-wise boarding fees and details of inclusions or additional charges.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ===== CTA + Footer (ek hi bg image) ===== -->
+    <footer class="site-foot">
+      <div class="cta">
+        <span class="cta-kicker">WELCOME TO THE ARYAN FAMILY</span>
+        <h2>Give Your Child a Place to Grow.</h2>
+        <p>Explore The Aryan School, a residential school in Dehradun, and take the first step towards admission.</p>
+        <button type="button" class="cta-btn" data-enquire><span>Enquire Now</span></button>
+      </div>
+
+      <div class="foot-wrap">
+        <div class="foot-grid">
+          <div class="foot-brand">
+            <a href="#" class="foot-logo"><img src="images/logo.webp" alt="The Aryan School" /></a>
+            <p>Co-ed CISCE day-boarding and residential school · Malsi-Greens, Dehradun</p>
+          </div>
+          <address class="foot-contact">
+            <h3>Contact</h3>
+            <p>Malsi-Greens, Mussoorie Road, Dehradun – 248001, Uttarakhand.</p>
+            <p>
+              Call: <a href="tel:+918439311942">+91 8439311942</a> | <a href="tel:+911352733657">+91 135-2733657</a>
+            </p>
+            <p>Email: <a href="#">aryan@thearyanschool.com</a></p>
+          </address>
+        </div>
+        <div class="foot-bottom">© 2026 The Aryan School. All rights reserved.</div>
+      </div>
+    </footer>
+    <script src="js/main.js"></script>
+    <script src="js/animation.js"></script>
+  </body>
+</html>
