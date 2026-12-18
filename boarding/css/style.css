@@ -1305,7 +1305,7 @@ body {
 }
 .v-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: calc(35 * var(--u));
 }
 .vcard {
