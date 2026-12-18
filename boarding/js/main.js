@@ -201,7 +201,7 @@ items.forEach(item => {
 /* ===== Form ===== */
 const CRM = {
   url: 'https://crm.mediagarh.com/CRM/api/leads/create',
-  apiKey: 'B62d20f5cd5e82d3ee1cfe7fc85cccbbe43db37e36830923557c912602afe023',
+  apiKey: 'b62d20f5cd5e82d3ee1cfe7fc85cccbbe43db37e36830923557c912602afe023',
   formId: 124,
   thankYouUrl: '../thank-you.html',
   phone: '+91 8439311942'
@@ -300,7 +300,7 @@ form.addEventListener('submit', async e => {
       headers: {
         'Content-Type': 'application/json',
         Accept: 'application/json',
-        'X-Api-Key': CRM.apiKey
+        'X-API-KEY': CRM.apiKey
       },
       body: JSON.stringify(payload)
     });

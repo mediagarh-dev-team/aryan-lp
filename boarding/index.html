@@ -108,19 +108,24 @@
             aria-label="Mobile Number"
             inputmode="numeric"
             autocomplete="tel"
-            pattern="[6-9][0-9]{9}"
+            minlength="10"
             maxlength="10"
             required
           />
           <select class="form-select" name="grade" aria-label="Class" required>
             <option value="">Select Class</option>
-            <option>IV</option>
-            <option>V</option>
-            <option>VI</option>
-            <option>VII</option>
-            <option>VIII</option>
-            <option>IX</option>
-            <option>XI</option>
+            <option>Class 1</option>
+            <option>Class 2</option>
+            <option>Class 3</option>
+            <option>Class 4</option>
+            <option>Class 5</option>
+            <option>Class 6</option>
+            <option>Class 7</option>
+            <option>Class 8</option>
+            <option>Class 9</option>
+            <option>Class 10</option>
+            <option>Class 11</option>
+            <option>Class 12</option>
           </select>
           <input class="form-control" name="state" placeholder="State" aria-label="State" required minlength="2" />
           <input class="form-control" name="city" placeholder="City" aria-label="City" required minlength="2" />
@@ -456,12 +461,7 @@
         </p>
         <div class="v-grid">
           <div class="vcard">
-            <video
-              src="videos/testimonial-1.mp4"
-              poster="images/video-poster-1.jpg"
-              playsinline
-              preload="metadata"
-            ></video>
+            <video src="images/testimonial-video-1.mp4" playsinline preload="metadata"></video>
             <button type="button" class="vbtn" aria-label="Play or pause video 1">
               <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" />
@@ -473,12 +473,7 @@
             </button>
           </div>
           <div class="vcard">
-            <video
-              src="videos/testimonial-2.mp4"
-              poster="images/video-poster-2.jpg"
-              playsinline
-              preload="metadata"
-            ></video>
+            <video src="images/testimonial-video-2.mp4" playsinline preload="metadata"></video>
             <button type="button" class="vbtn" aria-label="Play or pause video 2">
               <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true">
                 <path d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z" />
@@ -491,7 +486,7 @@
           </div>
           <div class="vcard">
             <video
-              src="videos/testimonial-3.mp4"
+              src="images/testimonial-video-3.mp4"
               poster="images/video-poster-3.jpg"
               playsinline
               preload="metadata"

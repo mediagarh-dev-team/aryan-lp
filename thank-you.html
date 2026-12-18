@@ -322,21 +322,6 @@
             <span class="ty-detail-label"><i class="bi bi-telephone"></i> Phone Number</span>
             <span id="valPhone" class="ty-detail-value"></span>
           </div>
-
-          <div id="rowClass" class="ty-detail-row d-none">
-            <span class="ty-detail-label"><i class="bi bi-mortarboard"></i> Class</span>
-            <span id="valClass" class="ty-detail-value"></span>
-          </div>
-
-          <div id="rowState" class="ty-detail-row d-none">
-            <span class="ty-detail-label"><i class="bi bi-geo"></i> State</span>
-            <span id="valState" class="ty-detail-value"></span>
-          </div>
-
-          <div id="rowCity" class="ty-detail-row d-none">
-            <span class="ty-detail-label"><i class="bi bi-geo-alt"></i> City</span>
-            <span id="valCity" class="ty-detail-value"></span>
-          </div>
         </div>
 
         <!-- Action Buttons -->
@@ -414,13 +399,6 @@
         fillDetail('rowName', 'valName', name);
         fillDetail('rowEmail', 'valEmail', email);
         fillDetail('rowPhone', 'valPhone', phone);
-        fillDetail(
-          'rowClass',
-          'valClass',
-          urlParams.get('class') || urlParams.get('grade') || storedData.grade || storedData.class || '',
-        );
-        fillDetail('rowState', 'valState', urlParams.get('state') || storedData.state || '');
-        fillDetail('rowCity', 'valCity', urlParams.get('city') || storedData.city || '');
 
         // Show details card only if at least one field is available
         if (hasAnyDetail) {

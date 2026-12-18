@@ -1310,7 +1310,7 @@ body {
 }
 .vcard {
   position: relative;
-  aspect-ratio: 450/640;
+  aspect-ratio: 450/270;
   overflow: hidden;
   border: 1.5px dashed #cdd7ee;
   border-radius: calc(32 * var(--u));
