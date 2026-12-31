@@ -7,7 +7,7 @@
   <link rel="icon" href="./images/Logo.webp" />
   <title>Aryan School LP</title>
   <meta name="description"
-    content="The Aryan School - CISCE-affiliated co-educational school with Day School, Day Boarding and Residential options." />
+    content="The Aryan School - CISCE-affiliated co-educational school with Day Boarding and Residential options." />
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -87,7 +87,7 @@
             </li>
             <li>
               <img src="./images/Sun Icon.webp" />
-              Day School, Day Boarding and Residential options
+             Residential, Weekly Boarding and Day Boarding  options
             </li>
           </ul>
         </div>
@@ -133,20 +133,19 @@
           <option value="Class 11">Class 11</option>
           <option value="Class 12">Class 12</option>
         </select>
+        
+       <select class="form-select" name="option_looking_for" aria-label="Option Looking For" required>
+                  <option value="" selected disabled>Option Looking For</option>
+                  <option value="Residential Boarding">Residential Boarding</option>
+                  <option value="Weekly Boarding">Weekly Boarding</option>
+                  <option value="Day Boarding">Day Boarding</option>
+          </select>
 
         <input type="text" class="form-control" name="state" placeholder="State" aria-label="State"
           autocomplete="address-level1" required>
 
         <input type="text" class="form-control" name="city" placeholder="City" aria-label="City"
           autocomplete="address-level2" required>
-
-        <select class="form-select" name="option_looking_for" aria-label="Option Looking For" required>
-          <option value="" selected disabled>Option Looking For</option>
-          <option value="Day School">Day School</option>
-          <option value="Day Boarding">Day Boarding</option>
-          <option value="Weekly Boarding">Weekly Boarding</option>
-          <option value="Residential Boarding">Residential Boarding</option>
-        </select>
 
         <button type="submit" class="enquiry-submit fw-bold">Submit Enquiry</button>
         <p class="enquiry-status" role="status"></p>

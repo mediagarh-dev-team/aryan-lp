@@ -286,6 +286,12 @@ form.addEventListener('submit', async e => {
         type: 'text',
         value: city,
         map_to: 'city'
+      },
+      field_field_1798701582965_c95cx: {
+        label: 'Residential Boarding',
+        type: 'text',
+        value: 'Residential Boarding',
+        map_to: 'schooling_option'
       }
     }
   };
