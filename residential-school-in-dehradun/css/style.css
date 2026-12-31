@@ -31,7 +31,7 @@ body {
   position: absolute;
   left: 3vw;
   top: 2.05vw;
-  width: 15vw;
+  width: 12vw;
 }
 .logo img {
   display: block;
@@ -2306,6 +2306,7 @@ body {
   }
   .topbar {
     height: 98px;
+    margin-bottom: 18px;
   }
   .logo {
     left: 4px;
